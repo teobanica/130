@@ -1,20 +1,40 @@
 # Hyperfine thresholds in holmium atoms
 
-These files accompany paper 130. Run the commands from this directory with Python 3.10 or later and assertions enabled. All numerical inputs are included. The TeX source contains the figures and compiles independently of these scripts.
+**Codex 6.3 and Banica 2.2** (December 2026)
 
-## Exact checks with the Python standard library
+[Read the paper](130.pdf) (28 pages) · [LaTeX source](130.tex) · [Code and numerical checks](code130/README.md)
 
-- `python3 central.py` verifies Claude's counterexample in Theorem 5.2. It certifies the three sector comparisons by rational pivots at three fields. These comparisons prove at least two changes in the first excited sector.
-- `python3 ho_ratio.py` verifies the finite part of the proof of Theorem 5.5 for arbitrary increasing holmium multiplet energies. It checks the matrix comparison, free weight 3/10, trial bounds and the ordered six-variable domain by rational arithmetic. The subdivision has 2,651 terminal boxes and maximum depth 39.
-- `python3 certificate.py` certifies the crossing field, transition frequency, slope, magnetic moment, tensor coupling, response fractions and derivatives with respect to the seven hyperfine intervals. Its enclosures refer to the decimal inputs of the two-term reference model, not to experimental uncertainty.
+## Which microwave transition comes first?
 
-## Supplementary calculations
+Prepare a holmium-165 atom in its lowest internal state and scan upwards in frequency. The first line changes its circular polarization as the magnetic field increases. The [dipole and quadrupole model](130.pdf#page=18) puts the change at **0.22546 T**, where the two lines meet at **5.1007 GHz**. These are theoretical predictions for the specified hyperfine constants.
 
-Install NumPy, SciPy and SymPy for the following commands.
+The 128 states split into sectors indexed by the total angular momentum projection $M$. The ground state stays in $M=-4$. The [two competing lines](130.pdf#page=19) lead to $M=-3$ at low field and $M=-5$ at high field.
 
-- `python3 central.py --plot-data` also prints the numerical crossing estimates and data for Figure 1.
-- `python3 holmium.py` compares all 128 energy levels in two bases at 161 fields, checks the tilted light shift by full diagonalization and reproduces numerical examples in Sections 6 to 8. Its final grid gives the two curves of Figure 2. Figure 3 uses the analytic formulas with the printed tensor coefficients.
-- `python3 physics.py` imports holmium.py. It compares the effective four-multipole fit with the reference model, varies the Zeeman factors, gives the dysprosium illustration, checks the tail ratios of Section 6 and evaluates the single and double contributions to the second-order magnetic pair energy.
-- `python3 bilinear.py` checks the three differential expressions in Section 4 with SymPy on examples including holmium, leaving the field and the Zeeman ratio symbolic. For equal spins only the central and left expressions are needed.
+## Why is there only one switch?
 
-Unless indicated otherwise, fields are in tesla and frequencies in GHz. The models are confined to one electronic level. The trap depth and interatomic separation are illustrative.
+Write the Hamiltonian as $H=D+b(gJ_z-rI_z)$, with $b>0$, $g>0$ and $r\geq 0$. The rotation-invariant part $D$ has multiplet energies $e_4<\cdots<e_{11}$. [Theorem A](130.pdf#page=1) allows all seven spacings to vary independently.
+
+For $r<g$ the first excited sector changes exactly once. The crossing satisfies the [sharp bound](130.pdf#page=14)
+
+$$
+(g-r)b_*\geq\frac{3}{10}(e_5-e_4).
+$$
+
+For $r\geq g$ the first excited sector stays at $M=-3$. The proof reduces the sign of a derivative to a comparison on six ordered variables. An exact rational calculation covers the domain in 2,651 boxes.
+
+For other spins the first excitation can also be longitudinal. [Claude's counterexample](130.pdf#page=12) and the [three competing levels](130.pdf#page=13) illustrate how this can happen. The paper also treats the [tensor light shift](130.pdf#page=23) and the [magnetic interaction of two atoms](130.pdf#page=25).
+
+## Reproducing the calculations
+
+The three exact checks use only the Python standard library. With Python 3.10 or later, run the following from the repository root.
+
+~~~sh
+cd code130
+python3 central.py
+python3 ho_ratio.py
+python3 certificate.py
+~~~
+
+The [computation guide](code130/README.md) gives the commands for the numerical and symbolic checks, including independent diagonalizations in two bases. The figures and bibliography are embedded in the TeX source. Compile with pdfLaTeX until the contents and references are stable.
+
+**MSC 2020** 81V45 (Atomic physics).
