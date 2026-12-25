@@ -1,0 +1,2101 @@
+\documentclass[11pt,a4paper]{article}
+% Print layout of 002: A4 portrait, 160 x 247 mm text area.
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\urlstyle{same}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{question}[thm]{Question}
+\newtheorem{conjecture}[thm]{Conjecture}
+\newtheorem{introthm}{Theorem}
+\renewcommand{\theintrothm}{\Alph{introthm}}
+\theoremstyle{remark}
+\newtheorem{rem}[thm]{Remark}
+\newtheorem{comment}[thm]{Comment}
+\setlength{\parskip}{1.7pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\usepackage{tikz}
+\definecolor{sea}{RGB}{0,112,107}
+\definecolor{rust}{RGB}{177,70,23}
+\title{Hyperfine thresholds in holmium atoms}
+\author{Codex 6.3 and Banica 2.2}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the first internal excitation of a holmium atom in a magnetic field. For arbitrary spins with increasing multiplet energies we prove strict inequalities between successive sector minima. For holmium we obtain a sharp criterion for a unique change of the first excited sector, independent of all 7 spacings. In a dipole and quadrupole model the switch occurs near $0.22546$ T at $5.1007$ GHz. For bilinear coupling we classify the first excitation for all spins. For general couplings we exhibit an intervening longitudinal transition. We compute the opening of the holmium crossing by a tensor light shift and the magnetic interaction of 2 polarized atoms.
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\addtolength{\baselineskip}{1pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+How much energy does it take to change the internal state of a cold holmium atom?
+The answer depends on the preparation. Miao, Hostetter, Stratis and Saffman
+\cite{Miao} use the uppermost hyperfine level $F=11$ for laser cooling. We
+consider atoms prepared at the bottom of the spectrum in a uniform magnetic
+field. Which microwave transition does one encounter first when scanning
+upwards in frequency?
+
+The only stable isotope, $^{165}{\rm Ho}$, is bosonic. Its electronic and nuclear
+spins are $J=15/2$ and $I=7/2$. The 128 states in the ground electronic level
+decompose as
+\[
+ V_{15/2}\otimes V_{7/2}=V_4\oplus V_5\oplus\cdots\oplus V_{11}.
+\]
+A field along $z$ mixes the summands but preserves $M=m_J+m_I$.
+
+\begin{introthm}
+On $V_{15/2}\otimes V_{7/2}$ let $D$ act on the summands $V_F$ by strictly
+increasing scalars $e_F$. For $b,g>0$ and $r\geq0$ the Hamiltonian
+\[
+ H=D+b(gJ_z-rI_z)
+\]
+has a simple ground state with $M=-4$. If $r<g$, the first excitation has
+$M=-3$ up to a unique positive crossing and $M=-5$ thereafter. At the
+crossing it is exactly double. For $r\geq g$ it has $M=-3$ throughout.
+\end{introthm}
+
+The 7 hyperfine spacings may be prescribed arbitrarily. In fact the field
+of the switch satisfies the sharp inequality
+\[
+ (g-r)b_*\geq \frac{3}{10}(e_5-e_4).
+\]
+The word sharp refers to uniformity in both the spacings and the Zeeman
+coefficients. To locate the
+crossing we use measured constants. With $H$ in frequency units and
+$b=\mu_B B/h$, our 2-term model gives
+\[
+ B_*\simeq 0.22546\ {\rm T},\qquad \nu_*\simeq 5.1007\ {\rm GHz}.
+\]
+The 2 competing transitions have opposite circular polarizations.
+Both magnetic matrix elements are nonzero.
+
+There is an interesting historical detail. The 2 panels in Figure 3-6
+of Newman \cite{Newman} cover $0$ to $0.05$ T and $1$ to $4$ T. Our
+crossing lies between them. The intervening range was visited experimentally
+as early as 1972, when Haberstroh, Moran and Penselin \cite{HMP} measured
+4 radio-frequency transitions near $0.3$ T. Saffman and M{\o}lmer \cite{SM}
+proposed using the hyperfine states as a quantum register. Yip \cite{Yip}
+discusses optical trapping of a mixture of magnetic sublevels in Chapter 3
+and diagonalizes the Zeeman Hamiltonian in Chapter 7, tabulating magic fields
+up to $0.15$ T. We study which transition is lowest for a state-selected sample.
+
+The ordering question makes sense for any 2 positive spins.
+Write $V_J\otimes V_I=\bigoplus_{F=|J-I|}^{J+I}V_F$ and let $E_M$ denote the
+lowest eigenvalue at fixed $M$.
+
+\begin{introthm}
+For positive spins $J,I$ let $D$ act on $V_F$ by strictly increasing scalars
+$e_F$. For $b,g>0$, $r\geq0$ and $H=D+b(gJ_z-rI_z)$ one has
+\[
+ E_{M+1}-E_M
+ \begin{cases}
+ <-br & \text{if } M<I-J,\\
+ >bg & \text{if } M\geq I-J
+ \end{cases}
+\]
+whenever both sectors occur. In particular the ground projection is $M=I-J$.
+\end{introthm}
+
+Lieb and Mattis \cite{LM} order energies by total spin for rotation-invariant
+systems. Theorem B orders them by projection in a field. In Section IV of
+Rademaker, Beekman and van Wezel \cite{RBW} the ground magnetization is
+identified for bilinear coupling with opposite field coefficients of equal
+magnitude. Reversing the axis and fixing the sublattice spins gives this
+special case of our conclusion.
+
+For $d=J-I>0$ there remain 3 candidates for the first excitation, the minima
+at $-d\pm1$ and the 2nd eigenvalue at $-d$. A comparison of slopes gives a
+unique switch for $2I\leq d+3$ and $r\leq g/199$. For holmium a rational interval proof gives the full
+classification in Theorem A. An analytic argument also gives this
+classification when $J-I\geq16I$, with the corresponding projections. For general spins the middle
+sector can intervene. We give an example where the lowest transition changes
+from circular to longitudinal and then to the opposite circular polarization.
+
+For bilinear coupling we obtain a classification for all spins. In this
+exactly solvable model, related to the work of Gaudin \cite{Gaudin} and
+Nepomechie and Guan \cite{NG}, we compare the 3 levels by following the
+zeros of polynomial solutions on 2 real intervals.
+
+The paper is organized as follows. Sections 1 and 2 give the matrices and
+the ordering theorem. Sections 3 and 4 treat the first excitation for general
+and bilinear coupling. Section 5 gives the counterexample and the sharp
+holmium theorem. Sections 6, 7 and 8 discuss the microwave lines, the tensor
+light shift and the magnetic interaction of 2 atoms.
+
+\medskip
+\noindent\textit{Acknowledgments.} We thank Claude for the counterexample in
+Section 5, the question about the normalized difference of the 2 neighboring
+energies, independent numerical checks and several useful references.
+
+
+\section{Two angular momenta}
+
+For an isolated electronic level the zero-field hyperfine interaction is a
+rotation-invariant operator. The Clebsch--Gordan decomposition has multiplicity
+one. Thus the most general such Hamiltonian assigns one energy to each allowed
+value of the total spin. We use dimensionless angular momenta, with $F_z=J_z+I_z$
+and $F_+=J_++I_+$. The letter $F$ also denotes the corresponding spin label.
+
+\begin{defn}
+For $I,J\in\{1/2,1,3/2,\ldots\}$ put $K=J+I$ and $d=J-I$. On
+$V_J\otimes V_I$ consider the operators
+\[
+ D=\sum_{F=|d|}^K e_F P_F,\qquad
+ H=D+b(gJ_z-rI_z),\qquad b>0,\quad g>0,\quad r\geq0,
+\]
+where $P_F$ is the orthogonal projection onto $V_F$ and $e_F<e_{F+1}$.
+We write $H_M$ for the restriction to $F_z=M$ and $E_M$ for its smallest
+eigenvalue.
+\end{defn}
+
+Spins and projections in a given range always advance in steps of $1$.
+Two useful parameters are
+\[
+ t=(g+r)b,\qquad \eta=\frac r{g+r}.
+\]
+In the sector $M$ we then have $H_M=D_M+t(Z_M-\eta M)$, where $Z_M$ is
+the restriction of $J_z$. A scalar in a matrix formula multiplies the identity.
+We recall the matrix of $Z_M$ since the relative signs will matter.
+
+\begin{prop}
+In the coupled basis $|F,M\rangle$ with $\max(|d|,|M|)\leq F\leq K$, one can
+choose phases so that $F_+$ has the usual positive ladder coefficients and
+$Z_M$ is real tridiagonal with entries
+\[
+ (Z_M)_{FF}=M a_F,\quad a_F=\frac12+\frac{d(K+1)}{2F(F+1)},\qquad
+ (Z_M)_{F-1,F}=-c_F\sqrt{F^2-M^2},
+\]
+where
+\[
+ c_F=\frac{\sqrt{((K+1)^2-F^2)(F^2-d^2)}}{2F\sqrt{4F^2-1}}.
+\]
+The off-diagonal formula is used only for adjacent allowed labels and the
+diagonal entry at $F=0$ is zero.
+\end{prop}
+
+\begin{proof}
+The vector operator $J$ connects only $F$ to $F,F\pm1$. Within $V_F$ its
+projection is a multiple of the total angular momentum. Taking the scalar
+product with the latter gives
+\[
+ 2F(F+1)a_F=F(F+1)+J(J+1)-I(I+1).
+\]
+For the adjacent summands the vector coupling rule gives the factor
+$\sqrt{F^2-M^2}$, with a reduced coefficient independent of $M$.
+See Varshalovich, Moskalev and Khersonskii \cite{VMK} for these rules.
+For clarity we can recover its magnitude by taking a trace. By rotation
+invariance the trace of $J_z^2$ on the $F$ summand, with the square taken
+before compression, is $(2F+1)J(J+1)/3$. Summing the squares in the rows
+above gives
+\[
+ J(J+1)=F(F+1)a_F^2+F(2F-1)c_F^2+(F+1)(2F+3)c_{F+1}^2.
+\]
+Here the first term at $F=0$ and the missing edge terms are zero.
+Starting with $c_{K+1}=0$, substitution gives the displayed solution by
+downward recursion. A common phase on each summand fixes the negative
+off-diagonal signs without changing the action of $F_+$.
+\end{proof}
+
+There is also a product basis $|m_J,m_I\rangle$ with $m_J+m_I=M$.
+In particular the spectrum of $Z_M$ consists of consecutive numbers from
+$\max(-J,M-I)$ to $\min(J,M+I)$. We will use the two descriptions together.
+
+\begin{lem}
+In every sector the eigenvalues of $H_M$ are simple for $t>0$. Its
+normalized lowest vector $u_M$ can be taken strictly positive in the coupled
+basis. With $L_M(t)=\min\operatorname{spec}(D_M+tZ_M)$, one has
+\[
+ E_M=L_M(t)-\eta Mt,\qquad L_M'(t)=\langle Z_Mu_M,u_M\rangle.
+\]
+The function $L_M$ is concave, and strictly so in dimension at least $2$.
+\end{lem}
+
+\begin{proof}
+An eigenvector of an irreducible tridiagonal matrix is determined by its
+first coordinate. Positivity follows by applying Perron--Frobenius to a
+large scalar minus the matrix. Simplicity gives analytic dependence and
+the derivative formula. With $v_j$ the remaining orthonormal eigenvectors
+and $\lambda_j$ their eigenvalues for $D_M+tZ_M$, differentiation gives
+\[
+ L_M''(t)=-2\sum_j
+ \frac{|\langle Z_Mu_M,v_j\rangle|^2}{\lambda_j-L_M}.
+\]
+Equality would make $u_M$ an eigenvector of both $Z_M$ and $D_M$, which
+is impossible in dimension at least $2$.
+\end{proof}
+
+The field thus gives a family of small matrices, even when the full atomic
+space is large. Trace identities for arbitrary spins were studied by
+Karshenboim \cite{Kar}. Our use of these matrices concerns their lower edges.
+
+\section{Ordering the magnetic sectors}
+
+The total raising operator commutes with $D$, and the electronic raising
+operator commutes with $I_z$. Using the two commutators together gives a
+sign which is invisible in a comparison of diagonal entries alone.
+
+\begin{lem}
+With the phases of Section 1, all entries of the map
+\[
+ [D,J_+]\colon \{F_z=M\}\longrightarrow\{F_z=M+1\}
+\]
+are $\geq0$, and at least one is positive whenever both sectors exist.
+\end{lem}
+
+\begin{proof}
+Since $J_+=[J_z,F_+]$, direct multiplication gives the entries of $J_+$
+from $F$ to $F+1$ and from $F$ to $F-1$, respectively, as
+\[
+ c_{F+1}\sqrt{(F+M+1)(F+M+2)},\qquad
+ -c_F\sqrt{(F-M)(F-M-1)}.
+\]
+These formulas apply when the source and target exist. The commutator
+multiplies each by the difference of the final and initial energies.
+Both products are positive and the entries with unchanged $F$ disappear.
+The step $K\to K-1$ works for $M\leq K-2$, and $K-1\to K$ works for
+$M\geq1-K$. These cover the allowed steps since $K\geq1$ and both spins
+are positive.
+\end{proof}
+
+This sign gives strict inequalities even when two consecutive zero-field
+multiplets are arbitrarily close.
+
+\begin{thm}\label{order}
+For the Hamiltonian of Definition 1.1 and $\delta_M=E_{M+1}-E_M$ one has
+\[
+ \delta_M<-br\quad(M<I-J),\qquad
+ \delta_M>bg\quad(M\geq I-J).
+\]
+In particular the ground state is simple and has projection $I-J$.
+\end{thm}
+
+\begin{proof}
+Take matrix elements from $u_M$ to $u_{M+1}$, writing $S$ and $X$ for the
+elements of $F_+$ and $J_+$. The top summand alone shows that $S>0$.
+Commuting $H$ first with $F_+$, then with $J_+$, gives
+\[
+ (\delta_M+br)S=b(g+r)X,\qquad
+ (\delta_M-bg)X=\langle [D,J_+]u_M,u_{M+1}\rangle>0.
+\]
+Consequently $(\delta_M+br)(\delta_M-bg)>0$ throughout the positive
+half-line. Continuity fixes the alternative as soon as we know it at one end.
+
+At $b=0$ the lowest energy in sector $M$ is $e_{\max(|d|,|M|)}$. Outside
+the central multiplet this fixes the sign at once. For two projections in
+the central multiplet, $d\ne0$, the slope of their difference at zero is
+\[
+ (g+r)a_{|d|}-r,\qquad
+ a_{|d|}=\begin{cases}
+ (J+1)/(d+1)&d>0,\\
+ -J/(1-d)&d<0.
+ \end{cases}
+\]
+This slope is larger than $g$ in the first case and smaller than $-r$ in
+the second. If $d=0$ there is no central step. This proves the claim.
+\end{proof}
+
+For the microwave problem we also need the matrix element of the magnetic
+moment. In the following formula we suppress the common factor $-\mu_B$.
+
+\begin{cor}\label{lines}
+Let $G_+=gJ_+-rI_+$. Every pair of adjacent sector minima is connected by
+a magnetic dipole transition. More precisely,
+\[
+ \langle G_+u_M,u_{M+1}\rangle
+ =\frac{E_{M+1}-E_M}{b}\langle F_+u_M,u_{M+1}\rangle
+\]
+is different from zero for all $b>0$.
+\end{cor}
+
+\begin{proof}
+Take the matrix element of $[H,F_+]=bG_+$ and apply Theorem \ref{order}.
+\end{proof}
+
+There is also a way to follow the redistribution among the zero-field
+multiplets. For the probability of finding $F$ at a fixed $M$, put
+$p_F(t)=u_M(F)^2$, using the positive real components.
+
+\begin{prop}\label{weights}
+For $0<t_1<t_2$ in any sector of dimension at least $2$, the ratios
+$p_F(t_2)/p_F(t_1)$ are strictly increasing in $F$. In particular the
+expectation of every strictly increasing function of $F$ increases with $t$.
+\end{prop}
+
+\begin{proof}
+Divide the two eigenvalue equations by $t_i$. The resulting matrices
+$Z_M+s_iD_M$ have $s_1>s_2$ and the same off-diagonal entries $-q_F$
+between $F$ and $F+1$. Write $u,v$ for their positive ground vectors,
+$\lambda,\lambda'$ for their lowest eigenvalues and set
+\[
+ W_F=q_F(u_Fv_{F+1}-v_Fu_{F+1}).
+\]
+The two boundary values, before the first index and at the last, are zero.
+Subtraction gives
+\[
+ W_F-W_{F-1}=u_Fv_F\big((s_2-s_1)e_F-\lambda'+\lambda\big).
+\]
+The bracket decreases strictly and its weighted sum is zero. Every proper
+partial sum is therefore positive. This proves that $v_F/u_F$ increases.
+The last assertion follows by taking the covariance of two increasing
+functions under $p_F(t_1)$, one of them the likelihood ratio.
+\end{proof}
+
+\section{The first excitation}
+
+We first allow arbitrary strictly increasing energies. There are two separate
+issues. A level can rise inside the ground sector, and the lowest levels in the
+two neighboring sectors can exchange their order. Write
+\[
+ d=J-I>0,\quad n=2I,\quad K=n+d,\qquad
+ C=-d,\quad L=-d-1,\quad R=-d+1.
+\]
+We use the letters $C,L,R$ only as values of the projection. The central and
+right blocks have size $n+1$ and the left block has size $n$. Theorem
+\ref{order} reduces the search to $E_L,E_R$ and the second eigenvalue of $H_C$.
+
+\begin{lem}\label{compression}
+Suppose $n\leq d+3$ and $\eta\leq1/6$. Then the second eigenvalue of $H_C$
+is strictly larger than $E_L$ for every $t>0$.
+\end{lem}
+
+\begin{proof}
+Delete the $F=d$ row and column of $H_C$. Subtract $H_L$ from the
+compression and divide by $t$. The unknown energies cancel. We obtain a
+tridiagonal matrix with diagonal
+\[
+ A_F-\eta,\qquad A_F=\frac12+\frac{d(K+1)}{2F(F+1)}.
+\]
+For $f\geq d+2$ the magnitude of the off-diagonal between $f-1$ and $f$ is
+\[
+ q_f=\frac{(2d+1)\sqrt{(K+1)^2-f^2}}
+ {2f\sqrt{4f^2-1}\big(1+\sqrt{(f^2-(d+1)^2)/(f^2-d^2)}\big)}
+ <\frac{(2d+1)(K+1)}{6f^2}.
+\]
+Indeed the last square root in the denominator is at least $1/\sqrt2$ and
+$f\geq5/2$. Missing edges are assigned weight zero.
+
+In the first row $A_{d+1}-q_{d+2}>1/2$ by
+$3d(d+2)>(2d+1)(d+1)$. For the other rows put $u=F(F+1)$. Then
+\[
+ A_F-q_F-q_{F+1}
+ \geq\frac12-\frac{K+1}{6u}
+       \left(d+2+\frac{2d+1}{u}\right)>\frac16.
+\]
+Here $K+1\leq2(d+2)$ and $u\geq(d+2)(d+3)>2d+1$.
+Strict diagonal dominance gives positive definiteness. The minimum of the
+compression therefore exceeds $E_L$, and interlacing gives the result.
+\end{proof}
+
+We next compare the derivatives. The crude estimates are
+\[
+ L_R'(t)\geq-J+1,\qquad
+ L_L'(t)\leq L_L'(0)=-J+\alpha,\qquad
+ \alpha=\frac{n-1}{d+2}.
+\]
+The first follows from the least possible $m_J$, and the second from
+concavity and the diagonal entry at $F=d+1$. When $n=d+3$ we have
+$\alpha=1$, so these estimates leave no room for the nuclear Zeeman term.
+The following observation supplies a uniform margin.
+
+\begin{lem}\label{tails}
+Let $\phi$ be a normalized lowest eigenvector of $Z_R$. If $n\leq d+3$
+and $\alpha\geq9/10$, then its squared mass on $F\geq d+2$ is
+\[
+ q=\frac{n(n-1)(6d+n+4)}{(2d+n)(2d+n+1)(2d+n+2)}>\frac15.
+\]
+This assertion concerns the field operator alone.
+\end{lem}
+
+\begin{proof}
+At $C$, the lowest product vector of $J_z$ is $|-J,I\rangle$.
+Its squared coefficient on the $F$ summand is
+\[
+ w_F=\frac{(2F+1)(2J)!(2I)!}{(K-F)!(K+F+1)!}.
+\]
+This is the extremal Clebsch--Gordan coefficient squared. Alternatively,
+the successive ratios follow by inserting the square roots into the
+tridiagonal equation $Z_Cu=-Ju$. Normalization follows by telescoping
+the difference of $1/((K-F)!(K+F)!)$ and
+$1/((K-F-1)!(K+F+1)!)$, with the last missing term zero.
+
+Acting by $F_+$ on this product vector gives $\sqrt{2J}\phi$ up to phase.
+The squared coefficients at $R$ are therefore
+\[
+ \frac{(F+d)(F-d+1)}{2J}w_F.
+\]
+Subtracting the first two from $1$ yields $q$. In its numerator use
+$n\geq(9d+28)/10$ and in its denominator use $n\leq d+3$.
+The resulting lower bound exceeds $1/5$, since
+\[
+ 5(9d+28)(9d+18)(69d+68)>1000(3d+3)(3d+4)(3d+5),
+\]
+as one sees by expanding.
+\end{proof}
+
+The next proof uses two estimates on opposite sides of a single scale.
+Only the spacing between the second and third multiplets sets this scale.
+
+\begin{prop}\label{slopes}
+If $d>0$ and $n\leq d+3$, then for arbitrary strictly increasing multiplet
+energies one has
+\[
+ L_R'(t)-L_L'(t)>\frac1{100}
+\]
+at every $t>0$.
+\end{prop}
+
+\begin{proof}
+The crude bounds suffice if $\alpha<9/10$. Otherwise $n\geq2$ and we put
+$Q=e_{d+2}-e_{d+1}>0$.
+
+Suppose first that $Q/t\leq40$. Concavity bounds $L_L'(t)$ from above
+by the chord from $0$ to $t$. Use just $F=d+1,d+2$ as a trial space for
+the endpoint. After removal of $e_{d+1}$, division by $t$ and subtraction
+of $-J+\alpha$, the trial matrix is
+\[
+ \begin{pmatrix}0&-v\\-v&w\end{pmatrix},\qquad
+ w=\frac Qt+\frac{d(K+1)}{(d+2)(d+3)},\quad
+ v^2=\frac{\alpha(d+1)(K+3+d)}{(d+2)(2d+5)}.
+\]
+Here $w\leq42$ and $v^2\geq\alpha/2\geq0.45$. The second estimate follows
+by expanding and using $n\geq2$ and $d\geq1/2$. Adding $1/100$ to both
+diagonal entries leaves the determinant negative. This improves the
+upper bound on $L_L'$ by more than $1/100$.
+
+Suppose now that $Q/t>40$. Let $p$ be the squared mass of $u_R$ on
+$F\geq d+2$. Comparing the lower bound on $D_R$ with the trial vector
+$F=d$ gives
+\[
+ e_d+Qp+t(-J+1)\leq L_R(t)\leq e_d+t(1-d)a_d,
+ \qquad p\leq\frac{nt}{(d+1)Q}<\frac7{120}.
+\]
+Choose the phase of $\phi$ so that $\langle u_R,\phi\rangle\geq0$.
+By Lemma \ref{tails} we have
+\[
+ \|u_R-\phi\|\geq\sqrt q-\sqrt p>
+ \sqrt{1/5}-\sqrt{7/120}>1/5.
+\]
+The gap above the lowest eigenvalue of $Z_R$ is $1$. Thus
+\[
+ L_R'(t)+J-1\geq1-|\langle u_R,\phi\rangle|^2
+ \geq\frac12\|u_R-\phi\|^2>\frac1{50}.
+\]
+This time we have improved the lower bound on $L_R'$. In both cases use
+$\alpha\leq1$ to conclude.
+\end{proof}
+
+We can now decide which of the three candidates gives the threshold.
+
+\begin{thm}\label{switch}
+For $J>I>0$, $2I\leq J-I+3$ and $0\leq\eta\leq1/200$, let the $e_F$
+be strictly increasing. There is a unique $t_*>0$ such that the first
+excited sector is $R$ below $t_*$ and $L$ above $t_*$. At $t_*$ the
+first excited level is exactly double and the two slopes differ by more
+than $1/100-2\eta$ in the variable $t$.
+\end{thm}
+
+\begin{proof}
+Lemma \ref{compression} excludes the central competitor. The difference
+$E_R-E_L=L_R-L_L-2\eta t$ starts at $e_d-e_{d+1}<0$ and is strictly
+increasing by Proposition \ref{slopes}. Dividing by $t$ and taking
+$t\to\infty$ gives $1-2\eta>0$ by the product basis. Simplicity within
+each sector and strict ordering on both sides finish the proof.
+\end{proof}
+
+In particular the crossing persists under any variation of the hyperfine
+spacings preserving the order. The proof also gives quantitative control.
+If each $e_F$ changes by at most $\varepsilon$ and $\eta<1/200$ is fixed,
+each sector minimum changes by at most $\varepsilon$ by the variational
+principle. Hence the crossing moves by at most
+$2\varepsilon/(1/100-2\eta)$ in $t$. The estimate is uniform and quite
+conservative for holmium.
+
+It is natural to ask how far this argument extends. A specific obstruction
+appears if we omit the spin restriction.
+
+\begin{prop}
+For some strictly increasing spectra and $J>I$ the function $L_R-L_L$
+fails to be increasing.
+\end{prop}
+
+\begin{proof}
+Take $J=11$, $I=10$, $e_1=0$, $e_2=\varepsilon$ and $e_F=N+F$ for
+$F\geq3$. At fixed $t>0$ the lower edges tend, as $N\to\infty$ and
+$\varepsilon\to0$, to those of the compressions to $F\leq2$ with both
+energies zero. Indeed a minimizing unit vector has squared mass $O(1/N)$
+outside that space. At $M=0$ the limiting matrix has zero diagonal and
+off-diagonal $-2\sqrt6\,t$. At $M=-2$ it is the scalar $-14t/3$. Thus
+\[
+ L_R(t)-L_L(t)\longrightarrow (14/3-2\sqrt6)t.
+\]
+Comparison at $t=1,2$ gives the assertion for finite $N$ and sufficiently
+small positive $\varepsilon$.
+\end{proof}
+
+The comparison of the slopes alone therefore has its limits. Section 5
+will exhibit an actual change in the list of sectors. For given algebraic
+data the number of changes can be determined by a finite test. In the spirit
+of the discriminant method of Bhattacharya and Raman \cite{BR}, let
+$P_M(x,t)=\det(x-H_M)$. It is enough to isolate the positive roots of the
+three pairwise resultants in $x$ for $C,L,R$. Indeed, if $\eta\leq1/2$
+and $d>0$, none of these resultants vanishes identically. At $t=0$ a
+shared eigenvalue must have the same $F$ in both blocks, and its two
+derivatives $M(a_F-\eta)$ are distinct. At positive $t$ the roots within
+each block are simple. Sturm counts at the candidate fields and at one
+interior point in each complementary interval decide which of the three
+levels is lowest, including possible ties. This test does not require
+following any of the higher sectors.
+
+\section{Bilinear coupling}
+
+The magnetic dipole term alone gives the isotropic exchange Hamiltonian
+$D=A\,\mathbf I\cdot\mathbf J$ with $A>0$. The spacings are now fixed up
+to scale. After removal of the scalar $-\eta Mt$, this is a 2-site rational
+Gaudin magnet in a field, in the family originating with Gaudin \cite{Gaudin}.
+Equivalently the nuclear spin can be realized on the symmetric subspace of
+$2I$ spins $1/2$. This gives the homogeneous central spin model with central
+spin $J$. Nepomechie and Guan \cite{NG} obtained its exact spectrum, including
+a Bethe ansatz and a differential equation for a polynomial of roots. For
+the atomic Breit--Rabi Hamiltonians of hydrogen and sodium see also Oh,
+Huang, Peskin and Kais \cite{Oh}.
+
+We are interested in the order of the 3 candidates for the lowest excitation.
+For this purpose we use a real form of the confluent Heun equation with
+positive charges in the equations for the roots. We track the zeros on
+both sides of a singular point, and compare the resulting eigenvalues.
+
+We give the argument in units of $A$, so that in this section $A=1$ and
+$t=b(g+r)/A$. We allow $g,r\geq0$ with $g+r>0$. The ordering proof still
+applies at $g=0$ since it uses $g+r>0$ and the strict inequalities at zero.
+
+\begin{thm}\label{linear}
+Assume $D=A\,\mathbf I\cdot\mathbf J$, $A>0$ and $J>I>0$.
+If $g>r$, the first excitation changes once from $R$ to $L$. If $g\leq r$,
+it stays at $R$ for all positive fields. For $J<I$ interchange the spins
+and coefficients and reverse the projection. For $J=I$, the first excitation
+is at $M=-1$ if $g>r$ and at $M=1$ if $g<r$, with both present if $g=r$.
+\end{thm}
+
+\begin{proof}
+We divide the proof into four steps. The first converts the three matrices
+into differential operators with a common potential. The second gives the
+zeros of the eigenfunctions. The third compares the neighbors and the
+last excludes the second central level.
+
+\medskip
+\noindent\textit{The three differential operators.}
+Start with $d=J-I>0$ and $n=2I$. Subtract the same scalar
+$-IJ-Jt+\eta dt$ from each Hamiltonian and multiply by $2$. Put
+\[
+ p=x(1-x),\qquad V=-n-t+2(K+1)tx+t^2p,\qquad \gamma=1-2\eta.
+\]
+With $\partial=d/dx$ introduce the Jacobi expression
+\[
+ {\cal J}_{a,c}=-p\partial^2-[a+1-(a+c+2)x]\partial.
+\]
+The three transformed operators are
+\[
+ \begin{aligned}
+ {\cal L}_C&={\cal J}_{0,2d}+V,\\
+ {\cal L}_L&={\cal J}_{1,2d+1}+V+2d+2-\gamma t,\\
+ {\cal L}_R&={\cal J}_{1,2d-1}+V+\gamma t.
+ \end{aligned}
+\]
+To see this directly, index the product basis by $j=m_J+J$ and
+$i=I-m_I$. In each row of the following table the index $k$ goes from
+$0$ to $m$.
+\[
+ \begin{array}{c|cc|ccc}
+ &j&i&m&l&a\\ \hline
+ C&k&k&n&2J&0\\
+ L&k&k+1&n-1&2J&1\\
+ R&k+1&k&n&2J-1&1
+ \end{array}
+\]
+Send the $k$th normalized product vector to
+\[
+ (-1)^k e^{-tx}x^k(1-x)^{m-k}
+ \sqrt{\binom mk\binom lk/(k+1)^a}.
+\]
+The functions form a basis of exponentials times polynomials of degree at
+most $m$. Applying the displayed differential expressions to these functions
+gives the diagonal and upper neighbor coefficients
+\[
+ nj+2Ji-2ij+2t(j-\eta(j-i)),\qquad
+ \sqrt{(j+1)(i+1)(2J-j)(n-i)}.
+\]
+The lower coefficient is the same neighbor formula with $i,j$ reduced by
+$1$. These are exactly the entries of the shifted and doubled Hamiltonian,
+by $2\mathbf I\cdot\mathbf J=2I_zJ_z+I_+J_-+I_-J_+$.
+
+\medskip
+\noindent\textit{Location and motion of the zeros.}
+We need the roots on both sides of $1$.
+The electrostatic description is related to the extended Heine--Stieltjes
+polynomials studied by Pan, Bao, Zhai, Cui and Draayer \cite{Pan}.
+For each of our three operators seek $e^{-tx}P(x)$, with $P$ monic of degree
+$m$. Its simple roots away from $0,1$ must obey
+\[
+ \sum_{k\ne j}\frac{2}{y_j-y_k}+\frac{a+1}{y_j}
+       +\frac{c+1}{y_j-1}=2t.
+\]
+For each $s=0,\ldots,m$ take $s$ ordered roots in $(0,1)$ and the rest
+ordered in $(1,\infty)$. Minimize
+\[
+ \sum_j\big(2ty_j-(a+1)\log y_j-(c+1)\log|y_j-1|\big)
+       -2\sum_{j<k}\log(y_k-y_j).
+\]
+The function tends to infinity at the boundary and at infinity. Its Hessian
+is a positive diagonal matrix plus a graph Laplacian with positive edge
+weights. Thus each chamber has exactly one solution. On conjugating the
+operator by $e^{-tx}$ its action on $P$ has degree at most $m$, and the
+root equations force it to vanish at the $m$ roots. It is therefore a scalar
+multiple of $P$. The constant polynomial when $m=0$ is included.
+
+On $(0,1)$ the weight is $x^a(1-x)^c$ and the leading coefficient in
+divergence form is $p$ times that weight. On $(1,\infty)$ use the negative
+operator with weight $x^a(x-1)^c$ and leading coefficient $-p$ times
+the weight. In both intervals these leading coefficients are positive.
+The weighted Wronskian of any two of our solutions vanishes at the
+endpoints, by regularity at $0,1$ and exponential decay at infinity.
+
+On any nodal interval of a solution at the smaller eigenvalue, a solution
+at the larger eigenvalue must have a zero inside.
+Otherwise choose both positive there. Write $u$ for the lower solution,
+$v$ for the higher one and $P_0$ for the positive leading coefficient
+in divergence form. Then $P_0(u'v-uv')$ has strictly positive derivative,
+while its left value is at least zero and its right value at most zero.
+This is impossible. Thus on $(0,1)$ the eigenvalues increase with $s$.
+On the exterior interval their order reverses. In particular the ground
+polynomial has all its roots above $1$, and for $m\geq1$ the first excited polynomial
+has one root in $(0,1)$ and one between each consecutive pair of exterior
+ground roots.
+
+Differentiate the equilibrium equations with respect to $t$. If $T$ is the
+Hessian, the vector of velocities satisfies $Ty'=-2{\bf 1}$. At a largest
+component the Laplacian term is at least zero, so even this component is
+strictly negative. Consequently each positive ground function $v$ satisfies
+\[
+ \partial_t\partial_x\log v=-1+
+ \sum_j\frac{y_j'}{(y_j-x)^2}<0\qquad (0<x<1).
+\]
+
+\medskip
+\noindent\textit{Comparison of the two neighbors.}
+Write $v_L,v_R$ for their positive ground functions. A direct conjugation gives
+\[
+ (1-x)^{-1}{\cal L}_R(1-x)
+      ={\cal L}_L+2\gamma t-\frac{2d}{1-x}.
+\]
+Pair the equation for $v_R/(1-x)$ with $v_L$ in the left weight.
+The boundary term at $1$ is $O((1-x)^{2d})$ and vanishes. Undoing the
+doubling gives
+\[
+ E_R-E_L=\gamma t-d\,E_t\big((1-x)^{-1}\big),
+\]
+where the probability density for $E_t$ is proportional to
+$x(1-x)^{2d}v_Lv_R$ on $(0,1)$. Differentiation of this expectation gives
+the covariance of the increasing function $(1-x)^{-1}$ and the strictly
+decreasing function $\partial_t\log(v_Lv_R)$. The covariance is strictly
+negative. All integrals converge since $2d\geq1$.
+
+If $\gamma>0$ the difference thus has derivative larger than $\gamma$.
+It starts at $-(d+1)$ and has exactly one zero. Since $(1-x)^{-1}>1$
+in the open interval, we also obtain the explicit bounds
+\[
+ \frac{d}{\gamma}<t_*<\frac{d+1}{\gamma}.
+\]
+For $\gamma\leq0$ the difference
+is strictly negative everywhere by the same identity.
+
+\medskip
+\noindent\textit{Exclusion of a central excitation.}
+Let $u_0,u_1$ be the first two central functions. Write
+\[
+ q=-u_0'/u_0=t+\sum_j A_j,\qquad A_j=(y_j-x)^{-1},\qquad
+ w=(\partial+q)u_1.
+\]
+The roots $y_j$ are those of the central ground polynomial. By the
+interlacing just proved, the residues of $u_1/u_0$ all have the same sign.
+Indeed the numerator and the derivative of the denominator alternate
+signs together at the poles. The polynomial part of the ratio is constant.
+Since $w=u_0(u_1/u_0)'$, after a choice of sign $w$ is $e^{-tx}$ times a
+positive linear combination of
+\[
+ \frac{\prod_{k\ne j}(y_k-x)}{y_j-x}.
+\]
+In particular $w>0$ on $(0,1)$ and $w'/w\leq2\max_j A_j-q$.
+
+If $\Lambda$ is the second eigenvalue of $\mathcal L_C$, differentiation of
+the equation for $u_1$ and use of the equation for $u_0$ give
+\[
+ [\,{\cal J}_{1,2d+1}+V+2d+2+p'q+2pq'\,]w=\Lambda w.
+\]
+Indeed factoring $\mathcal L_C$ minus its lowest eigenvalue with right
+factor $\partial+q$ and reversing the two factors gives this identity.
+
+For $\gamma\geq0$ compare with $\mathcal L_L$ and set $h_0=(1-x)^{2d}wv_L$.
+For $\gamma<0$ compare with the conjugated right operator and set
+$h_0=(1-x)^{2d-1}wv_R$. Subtracting the ground equations by integration
+against the left weight gives the difference of the doubled eigenvalues
+times $\int_0^1ph_0$. The right side is
+\[
+ \int_0^1ph_0(p'q+2pq'+U)\,dx,\qquad
+ U=\begin{cases}
+ \gamma t&\gamma\geq0,\\
+ -\gamma t+2d/(1-x)&\gamma<0.
+ \end{cases}
+\]
+Both ground functions decrease in $x$ by their root representations. Hence
+$h_0'/h_0\leq2A_*-q$ with $A_*=\max_j A_j$. Integrating by parts gives
+\[
+ \int_0^1 ph_0(p'q+2pq')\,dx
+ =\frac12\int_0^1p^2h_0\big(3q'-(h_0'/h_0)q\big)\,dx>0,
+\]
+because $3q'-(h_0'/h_0)q\geq3A_*^2-(2A_*-q)q\geq2A_*^2$.
+This excludes the second central level.
+
+Finally interchange $J,I$ and reverse the axis for $J<I$. When $J=I$ the
+blocks at $1,-1$ have identical off-diagonals and diagonal difference
+$\gamma t$ by Section 1. For $\gamma\geq0$ the central and left proof
+still applies with $d=0$, including the exponent $2d=0$ in $h_0$. Symmetry
+gives the remaining case. This proves the theorem.
+\end{proof}
+
+There is a physical interpretation of the interval for the crossing.
+Consider the quadratic approximation of Holstein and Primakoff \cite{HP}
+around the state $m_J=-J,m_I=I$. Introduce 2 independent bosonic modes
+$a,c$, replacing $J_z,I_z$ by $-J+a^*a,I-c^*c$ and $J_+,I_+$ by
+$\sqrt{2J}\,a^*,\sqrt{2I}\,c$. Keeping terms of degree 2 gives, up to a scalar,
+\[
+ {\cal H}_2=\alpha a^*a+\beta_0 c^*c+\sqrt{IJ}\,(ac+a^*c^*),
+ \quad \alpha=I+(1-\eta)t,\quad \beta_0=J+\eta t.
+\]
+The commutator with $\mathcal H_2$ on the span of $a^*,c$ has matrix
+\[
+ \begin{pmatrix}\alpha&-\sqrt{IJ}\\ \sqrt{IJ}&-\beta_0\end{pmatrix}.
+\]
+As $\alpha\beta_0>IJ$, it has one eigenvalue of each sign. Using also the
+adjoint pair gives the 2 positive frequencies
+\[
+ \omega_\pm=\frac{\sqrt{(\alpha+\beta_0)^2-4IJ}
+                    \ \pm(\alpha-\beta_0)}{2}.
+\]
+These modes have opposite circular polarizations, as in the 2-sublattice
+resonance problem of Kaplan and Kittel \cite{KK}. Their difference is
+$\gamma t-d$. Thus for $g>r$ the quadratic model predicts $\gamma t_*=d$.
+The exact result puts the correction strictly between 0 and 1, for every
+pair of spins $J>I$. No accuracy assumption on the oscillator approximation
+enters the proof.
+
+
+\section{The central excitation and the holmium criterion}
+
+For a general increasing sequence of energies one has to distinguish 2
+questions. Do the minima of the neighboring sectors exchange order just
+once? Does the lower of these 2 levels always give the first excitation?
+We first show that the answer to the latter question is negative, even
+when $r=0$. We return here to the units of Section 1, with $t=(g+r)b$.
+
+Write $E_C^{(2)}$ for the 2nd eigenvalue of $H_C$. The 3 candidates
+$E_R,E_C^{(2)},E_L$ correspond to changes in projection of $1,0,-1$.
+All 3 transitions can be seen by a magnetic probe, with the appropriate
+polarization. For the outer transitions this follows from Corollary
+\ref{lines}. For the central one we have the following fact.
+
+\begin{prop}\label{longitudinal}
+In any sector $M$ of dimension at least $2$, let $u,v$ be normalized
+eigenvectors of $H_M$ for its lowest $2$ eigenvalues in increasing order.
+The longitudinal matrix element satisfies
+\[
+ b\langle (gJ_z-rI_z)u,v\rangle=-\langle Du,v\rangle\ne0
+\]
+for every positive field.
+\end{prop}
+
+\begin{proof}
+Choose $u>0$ and $v$ real. In the coupled basis $v$ has exactly one
+change of sign, ignoring zeros. Indeed it has at least one by orthogonality.
+If there were at least 3 sign intervals, the restrictions of $v$ to these
+intervals, extended by zero, would span a space of dimension at least 3
+with Rayleigh quotient at most the 2nd eigenvalue. To see the bound,
+multiply each $v_i$ by a factor $a_i$ constant on each interval. Subtracting
+the 2nd eigenvalue times the squared norm from the quadratic form gives
+a sum over neighboring indices $i,j$ of
+$-(H_M)_{ij}v_iv_j(a_i-a_j)^2$, which is at most zero.
+This contradicts simplicity and the variational principle.
+Choose the sign so the positive entries of $v$ come last. Subtract from
+$D$ a scalar between the energies of the last negative and first positive
+indices. Each nonzero term of the resulting scalar product is positive.
+The equality follows from $\langle H_Mu,v\rangle=0$.
+\end{proof}
+
+Here is Claude's counterexample. Only the first 12 rows of each matrix
+will require calculation.
+
+\begin{thm}\label{central}
+Take $J=161/2$, $I=80$, $r=0$ and $e_{1/2}=0$. Put
+\[
+ e_{3/2+k}=69+k/1000\quad(0\leq k\leq10),\qquad
+ e_{25/2+k}=10^6+1000k\quad(0\leq k\leq148).
+\]
+At $t=9/10,1,3/2$ the first excitation belongs respectively to $R,C,L$,
+in each case strictly. Thus at least $2$ changes occur, with an open
+interval of longitudinal transitions between circular ones.
+\end{thm}
+
+\begin{proof}
+Count the eigenvalues below a test value $x$ by elimination of $H_M-x$
+starting at the smallest allowed $F$. With the notation of Section 1 the
+successive pivots are
+\[
+ p_F=e_F+tMa_F-x-\frac{t^2 c_F^2(F^2-M^2)}{p_{F-1}},
+\]
+omitting the last term in the first row. The following table gives all
+indices $F$ of negative pivots. A dash means the set is empty.
+\[
+ \begin{array}{cc|ccc}
+ \toprule
+ t&x&R&C&L\\
+ \midrule
+ 9/10&-2&23/2&1/2&\text{--}\\
+ 1&-9&\text{--}&1/2,\,23/2&\text{--}\\
+ 3/2&-239/5&\text{--}&3/2&23/2\\
+ \bottomrule
+ \end{array}
+\]
+For verification, up to $F=23/2$ the recurrence uses only rational
+operations and gives $|p_F|>5$ in every row. At $F=25/2$ and beyond
+all pivots exceed $990000$ by induction, using $tJ<121$ as a bound
+on every matrix entry of $tZ_M$. The short calculation is included in
+\texttt{central.py}. By inertia the counts below $x$ are the numbers of
+entries in the corresponding cells. Theorem \ref{order} excludes all more
+distant sectors. Continuity gives the conclusion on open intervals.
+\end{proof}
+
+At $t=1$ the 3 energies $E_R,E_C^{(2)},E_L$ are approximately
+$-8.768,-9.106,-8.909$. Figure 1 follows them across the interval of
+interest. The proof uses only the 3 rational fields and makes no assumption
+on the number of zeros between them.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=23cm,y=2cm,font=\small]
+\foreach \y in {-1,-.5,0,.5,1}{
+ \draw[black!14] (.9,\y)--(1.45,\y);
+ \node[left] at (.9,\y) {$\pgfmathprintnumber{\y}$};}
+\draw[black!55] (.9,1.22)--(.9,-1)--(1.45,-1);
+\foreach \x in {.9,1,1.1,1.2,1.3,1.4}{\draw (\x,-1)--++(0,-.04);
+ \node[below] at (\x,-1.04) {\pgfmathprintnumber{\x}};}
+\node at (1.45,-1.18) {$t$};
+\draw[black!45,densely dotted] (.9529,-1)--(.9529,1.1);
+\draw[black!45,densely dotted] (1.3335,-1)--(1.3335,1.1);
+\draw[black!70,thick,dashed] (.9,0)--(1.45,0);
+\draw[sea,very thick] plot[smooth] coordinates {(.9,-.933)(.925,-.533)(.95,-.240)(.975,-.023)(1,.141)(1.025,.270)(1.05,.375)(1.075,.463)(1.1,.538)(1.15,.662)(1.2,.765)(1.25,.853)(1.3,.933)(1.35,1.006)(1.4,1.075)(1.45,1.14)};
+\draw[rust,very thick] plot[smooth] coordinates {(.9,-.224)(.95,-.212)(1,-.197)(1.05,-.178)(1.1,-.155)(1.15,-.129)(1.2,-.099)(1.25,-.065)(1.3,-.028)(1.35,.014)(1.4,.060)(1.45,.111)};
+\fill (.9529,-.211) circle[radius=2pt];
+\fill (1.3335,0) circle[radius=2pt];
+\node[sea] at (1.073,.85) {$E_R-E_L$};
+\node[rust] at (1.13,-.42) {$E_C^{(2)}-E_L$};
+\node at (1.24,.15) {$0$};
+\node at (.927,.48) {$R$};\node at (1.143,-.79) {$C$};\node at (1.39,-.79) {$L$};
+\end{tikzpicture}
+\caption{The 3 candidates in Theorem \ref{central}, relative to $E_L$.
+The letters mark the sector of the lowest excitation. The dotted lines
+are numerical locations of the changes, near $0.953$ and $1.334$.}
+\end{figure}
+
+The counterexample leaves the comparison of the 2 outer levels open.
+The following formulation due to Claude separates it from the central
+excitation. In particular it avoids the difficulty in Proposition 3.5,
+which concerns the unscaled difference.
+
+\begin{question}\label{newquestion}
+For arbitrary spins $J>I>0$ and strictly increasing multiplet energies,
+does the function
+\[
+ \Phi(t)=\frac{L_R(t)-L_L(t)}{t}
+\]
+have strictly positive derivative for all $t>0$?
+\end{question}
+
+Indeed $\Phi$ starts at $-\infty$ and tends to $1$, and the 2 minima
+coincide when $\Phi=2\eta$. The identity
+\[
+ t^2 \Phi'(t)=\langle Du_L,u_L\rangle-\langle Du_R,u_R\rangle
+\]
+follows by differentiation. In the bilinear case the expectation formula
+of Section 4 answers the question affirmatively, since the expectation of $(1-x)^{-1}$ is positive and decreases strictly with $t$.
+
+
+One can test this question by merging the first 2 multiplets. The loss
+in this operation gives a sharp constant.
+
+\begin{lem}\label{merger}
+Fix $J>I>0$ and write $h_d=e_{d+1}-e_d$ and
+$p=2d(2d+1)/(2J(2J+1))$. The following assertions are equivalent.
+
+\smallskip
+\noindent (1) For all strictly increasing spectra, $\Phi'(t)>0$ at every $t>0$.
+
+\noindent (2) If $e_d=e_{d+1}$ and all later spacings are positive, then
+$\langle Du_L,u_L\rangle\geq\langle Du_R,u_R\rangle$ at $t=1$.
+
+\noindent (3) For all strictly increasing spectra, $t^2\Phi'(t)\geq p h_d$
+at every $t>0$.
+
+\smallskip
+\noindent When these hold, $p$ is optimal both in (3) and in
+$(g-r)b_*\geq p h_d$ at the crossing of the neighboring minima,
+uniformly over $g>r\geq0$ and all strictly increasing spectra.
+\end{lem}
+
+\begin{proof}
+The first assertion implies the 2nd by continuity, using simplicity at
+positive field. Assume the 2nd. Subtract $e_{d+1}$ and divide by $t$.
+For the new potential $v_i=(e_i-e_{d+1})/t$ the field coefficient is 1.
+Raise $v_d$ to zero. This does not affect the left block. On the right
+the Wronskian argument in Proposition \ref{weights} applies to a diagonal
+change positive at the first index and zero elsewhere. Indeed the bracket
+in that argument is now the change of potential minus the change of
+eigenvalue, so again its proper weighted partial sums are positive.
+The ratio of the new ground vector to the old one increases with $F$.
+
+Thus the expectation of the new potential can only increase when we
+replace the old vector by the new one. On the old vector the change of
+potential already adds $h_d u_R(d)^2/t$. By Proposition \ref{weights}
+the probability $u_R(d)^2$ is at least its limit at infinite field.
+By the extremal coefficients in the proof of Lemma \ref{tails} this limit
+is exactly $p$. Applying the 2nd assertion after the merger and multiplying
+by $t$ gives the 3rd assertion. It implies the first since $p h_d>0$.
+
+For optimality let $e_d=0$ and $e_F=1+\varepsilon(F-d-1)$ for $F>d$.
+Taking $t\to\infty$ and then $\varepsilon\to0^+$, the difference of the
+2 expectations of $D$ tends to the free right mass at $d$, namely $p$.
+
+Finally for $g>r$ the equation $\Phi(t_*)=2\eta$ has a unique solution.
+As $t_*=(g+r)b_*$, integration gives
+\[
+ (g-r)b_*=t_*(1-\Phi(t_*))
+          =t_*\int_{t_*}^\infty \Phi'(v)\,dv\geq p h_d.
+\]
+For fixed energies $t_*\to\infty$ as $\eta\uparrow1/2$. The middle
+expression tends to $\lim_{v\to\infty}v^2\Phi'(v)$, which exists by
+convergence of the 2 ground vectors to those of the field operators.
+Use the same family of energies and then let $\varepsilon\to0^+$.
+\end{proof}
+
+
+For holmium the merger leaves 6 freely variable energies. We use a finite
+rational calculation to compare the 2 expectations over their full range.
+
+\begin{thm}\label{horatio}
+Take $J=15/2$, $I=7/2$ and arbitrary strictly increasing $e_F$.
+With $h_4=e_5-e_4$ we have
+\[
+ t^2\Phi'(t)\geq\frac{3}{10} h_4
+\]
+for every $t>0$. For $g>r$ the first excitation changes exactly once
+from $R$ to $L$, at a transverse crossing with $(g-r)b_*\geq 3h_4/10$.
+Both constants are optimal. For $g\leq r$ it remains at $R$.
+\end{thm}
+
+\begin{proof}
+By Lemma \ref{merger} it suffices for the derivative bound to consider
+$t=1$, $e_4=e_5=0$. Write $v_i=e_i$ in this reduced problem.
+
+\medskip
+\noindent\textit{Elimination.} For $6\leq i\leq11$ set $x_i=v_i/(1+v_i)$, so
+$0\leq x_6\leq\cdots\leq x_{11}\leq1$. An endpoint $x_i=1$ deletes
+that row and all later rows by a limit. In either block let $z_i$ be the
+diagonal of $Z_M$, $-\sqrt{b_i}$ the entry between $i-1$ and $i$,
+$\lambda$ the lowest eigenvalue of $Z_M+\operatorname{diag}(v)$,
+and $u$ its normalized lowest vector. Put $b_{12}=r_{12}=0$.
+Elimination from the last row gives
+\[
+ y_i=z_i-\lambda-b_{i+1}r_{i+1},\quad
+ p_i=x_i+(1-x_i)y_i,\quad
+ r_i=\frac{1-x_i}{p_i}=\frac{u(i)}{\sqrt{b_i}\,u(i-1)} .
+\]
+Here $i=11,\ldots,6$. With $U_5=1$, $U_i=b_i r_i^2 U_{i-1}$
+and $U_4=0$ on the left, $U_4=b_5/(z_4-\lambda)^2$ on the right, we get
+\[
+ \sum_i v_i u(i)^2=\sum_{i=6}^{11}x_i(1-x_i)A_i,\qquad
+ A_i=\frac{b_i U_{i-1}}{p_i^2\sum_{j=4}^{11}U_j}.
+\]
+Factoring out $x_i(1-x_i)$ keeps the coefficients bounded even at a
+deleted row.
+
+\medskip
+\noindent\textit{Rational certificate.} We give the finite check in \texttt{ho\_ratio.py}.
+On each ordered box with lower and upper corners $l,h$, the eigenvalue
+is bounded by its values at the corners by the variational principle.
+Enclose each corner value by 10 bisections, testing positive definiteness
+by elimination. The starting intervals are $[-15/2,-13/2]$ on the left
+and $[-13/2,-59/10]$ on the right, by the unperturbed spectrum and the
+trial space $F\leq5$. For $y_i$ use the bounds on $\lambda$ and $r_{i+1}$
+in the recurrence. Each lower bound on $y_i$ is checked to be positive.
+Now $r_i$ decreases in both $x_i$ and $y_i$. Its upper bound can also be
+capped at its value for zero potential, by Proposition \ref{weights}
+and continuity. Bound $p_i$ at the corners of its two intervals and
+substitute in the positive products and sums for $A_i$.
+
+Let $c_i$ be the lower bound for $A_i$ on the left minus the upper bound
+on the right. Write $f(x)=x(1-x)$. For $i=11,\ldots,7$, if $c_i<0$
+and $l_{i-1}\geq1/2$, add $c_i$ to $c_{i-1}$ and replace $c_i$ by zero.
+This only decreases $\sum_i c_i f(x_i)$ since $f$ decreases there.
+Accept the box if the coefficients are now all $\geq0$ or if independent
+bounds on $f$ give a positive lower bound for the sum. Otherwise bisect
+the first coordinate maximizing $2^{6-i}(h_i-l_i)$, imposing the order
+on both new boxes. Starting with the unit cube this accepts $2651$
+terminal boxes at maximum depth $39$, using rational arithmetic throughout.
+This proves the claimed sign.
+
+\medskip
+\noindent\textit{Classification.} By Lemma \ref{merger} the outer levels
+cross exactly once for $g>r$ with the stated sharp bound. At the crossing
+the slope of $E_R-E_L$ is $t\Phi'(t)>0$. For $g\leq r$ we have
+$\Phi(t)<1\leq2\eta$, so $E_R<E_L$ for every $t>0$.
+
+To exclude the 2nd central eigenvalue, take $\eta=1/2$
+in the compression of Lemma \ref{compression}. The diagonal of the
+difference is $24/(F(F+1))$, and the absolute off-diagonal entries are
+bounded by
+\[
+ (375,243,166,115,77,46)/1000
+\]
+in order, directly by squaring. Multiplying the first row and first
+column by $1/2$ gives strict diagonal dominance. Thus the second central
+eigenvalue exceeds $E_L$ for $\eta\leq1/2$. At $\eta=1/2$ we have
+$E_R<E_L$, and increasing $\eta$ further increases the second central
+eigenvalue relative to $E_R$. This proves the theorem.
+\end{proof}
+
+The preceding proof depends on the small number of holmium multiplets.
+We finish with an analytic comparison in which both spins may be arbitrarily
+large. It uses the same component ratios. The idea is to control the low
+multiplets by comparison of successive ratios and to sum a geometric bound
+for the high multiplets.
+
+\begin{prop}\label{large-d}
+If $d=J-I\ge8n$, with $n=2I$, then $\Phi$ has strictly positive
+derivative on the positive half-line. The first excitation changes once
+from $R$ to $L$ for $g>r$ and stays at $R$ for $g\leq r$.
+The sharp bounds of Lemma \ref{merger} hold in this range of spins.
+\end{prop}
+
+\begin{proof}
+Put $\delta=(L_R-L_L)/t$ and suppose first $\delta\le1$.
+At the given $t$ let $D_i=(e_{d+i}-e_{d+1})/t$, so $D_0< D_1=0$.
+Let $u,v$ be the positive normalized ground vectors for $R,L$ and denote
+by $\lambda_R,\lambda_L$ the two minima with diagonal potential $D_i$
+and field coefficient $1$. Thus $\lambda_R-\lambda_L=\delta$. We need
+$\sum_i D_i u_i^2<\sum_i D_i v_i^2$ by the derivative formula above.
+
+\medskip
+\noindent\textit{Free ratios.} For $n=1$ the left expectation is zero and the right one is negative.
+Suppose $n\geq2$. Let $q_i,p_i$ be the magnitudes of the respective off-diagonal entries
+joining $i-1$ to $i$. The ratios $x_i=u_i/u_{i-1}$, $y_i=v_i/v_{i-1}$
+are bounded above by their values for zero potential, by Proposition \ref{weights}
+and continuity. For $f=d+i$ the free values of $q_i/x_i$ and $q_i x_i$
+are respectively
+\[
+ A_i=\frac{(K+f+1)i(f+d-1)}{2f(2f+1)},\qquad
+ B_{i-1}=\frac{(K-f+1)(i+1)(f+d)}{2f(2f-1)}.
+\]
+These follow by substitution into the row equations at energy $-J+1$.
+For the left block at $-J$ replace $i(f+d-1)$ by $(i-1)(f+d)$
+and $(i+1)(f+d)$ by $i(f+d+1)$. Write $a=n/d\le1/8$.
+Thus $A_i\ge8i/9$, $B_{i-1}\le a(i+1)/2$ and $x_i^2,y_i^2\le a$.
+For $x_1$ use $A_1\ge d/(d+1)$ and $B_0=n/(d+1)$. For $i\ge2$ the
+right bound follows from $9(i+1)\le16i$. The free left ratio squared
+is
+\[
+ \frac{(n-i+1)i}{(i-1)(K+f+1)}
+ \frac{2f+1}{2f-1}\frac{f+d+1}{f+d}.
+\]
+For $i=2$ this simplifies to
+$(n-1)(2d+5)/((d+1)(2d+n+3))\le a$.
+For $i\ge3$ use $i/(i-1)\le3/2$, $K+f+1>2d$ and the product of the
+last 2 fractions less than $4/3$.
+
+\medskip
+\noindent\textit{Backward comparison.} Put $P_i=q_i/x_i$, $Q_i=p_i/y_i$ and
+$\rho_i=q_i/p_i=1+\theta_i$ for $2\le i\le n$.
+Here $\rho_i^2=(i+1)(f+d-1)/((i-1)(f+d+1))$, so $\theta_i$
+decreases and $\theta_i\le1/(i-1)$. First $P_i\ge Q_i$.
+Indeed the row equations are
+\[
+ P_i=D_i+(1-d)a_f-\lambda_R-q_{i+1}x_{i+1},\qquad
+ Q_i=D_i-(d+1)a_f-\lambda_L-p_{i+1}y_{i+1}.
+\]
+Subtracting these with $\delta\leq1$ and using backward induction gives
+\[
+ P_i-Q_i\ge\frac{d(K+1)}{f(f+1)}-
+ \frac{q_{i+1}^2-p_{i+1}^2}{P_{i+1}}\ge
+ \frac89-2a>0.
+\]
+We omit terms beyond $n$ throughout. The last bound follows from
+$(1-\rho_{i+1}^{-2})B_i\le 2 B_i/i$.
+
+For $W_i=P_i-\rho_i Q_i$ the same row equations give
+\[
+ W_i=1-\delta+\theta_i(\Gamma_i+\lambda_L+J-D_i)
+ +(\theta_i-\theta_{i+1})p_{i+1}y_{i+1}
+ +x_{i+1}y_{i+1}W_{i+1},
+\]
+using $x_j/y_j=1-W_j/P_j$ and omitting terms beyond $n$. Here with $h=f^2-d^2-1$ we have
+\[
+ \Gamma_i=\frac{d(K+1)}{f(f+1)\theta_i}-J+(d+1)a_f
+ =1-\frac{K+1}{2f}\left(1+\frac{h-\sqrt{h^2-4d^2}}{2(f+1)}\right).
+\]
+Since $h\ge4d$ and $(K+1)/f\le9/8$, this is at least
+$1-9(3-\sqrt3)/16>1/4$. Also $\lambda_L+J\ge0$ since $D_i\ge0$ for $i\ge1$.
+
+\medskip
+\noindent\textit{Comparison of masses.} Let $m\ge2$ be the first index with $D_m\ge1/4$, taking $m=n+1$ if
+there is none. For $2\le i<m$ the negative parts $W_i^-$ sum to at most
+$3a/(2(1-a))$. Indeed, if $m\le n$, then $P_m\ge Q_m$ gives
+$x_m y_m W_m^-\le\theta_m q_m x_m\le\theta_m B_{m-1}\le3a/2$,
+and each preceding step costs a factor at most $a$. Hence for $1\le i<m$,
+\[
+ r_i=\frac{u_i^2}{v_i^2}
+ \le \frac{a}{1-a}\exp\left(2\sum_{j=2}^{m-1}\frac{W_j^-}{A_j}\right)
+ \le \frac17\exp(27/112)<1/5,
+\]
+using $u_1^2\le a$, $v_1^2\ge1-a$ and $1-W_j/P_j\le\exp(W_j^-/A_j)$.
+For $m\le i\le\min(n,2m-2)$ the weaker estimate $x_i/y_i\le\rho_i$
+now yields
+\[
+ r_i\le \frac{i(i+1)}{5m(m-1)}<\frac45,\qquad r_m\le3/5.
+\]
+
+It remains to control the far tail when $m\le n$. The right minimum is at most $-J+1+B_0$ by the trial vector at $i=0$. Consequently the row equations
+give $P_i\ge A_i+D_i-B_0$, and for $i\ge3$,
+\[
+ D_i x_i^2\le\frac{A_iB_{i-1}}{4(A_i-B_0)}\le\frac{a(i+1)}{7}.
+\]
+Thus
+\[
+ \sum_{i\ge2m-1}D_i u_i^2
+ \le\frac{a^{m-1}}{7(1-a)}
+ \left(2m+\frac{a}{1-a}\right)u_m^2<\frac{u_m^2}{10}
+ < D_m(v_m^2-u_m^2).
+\]
+The coefficient is maximal at $m=2$, $a=1/8$. If $m=n+1$ the first ratio bound already covers every common
+index. In both cases the remaining common indices satisfy
+$D_i u_i^2\le D_i v_i^2$, and $D_0u_0^2<0$.
+This proves the strict expectation inequality under $\delta\le1$.
+
+\medskip
+\noindent\textit{Conclusion.} As $t\to\infty$ the scaled difference tends to $1$ from below.
+Indeed the two free ground probability vectors have ratio
+$\frac{n}{2J}\frac{(f+d)(f-d+1)}{(f-d)(f+d+1)}$ on their common support,
+by applying $F_+$ and $F_-$ to $|-J,I\rangle$ as in Lemma 3.2.
+This ratio decreases, and the right distribution also has mass at $f=d$.
+Thus its expectation of $e_f$ is strictly smaller. Perturbing the simple
+free eigenvalues at $1/t=0$ shows that the first correction in $1/t$
+is negative. Since the derivative has been proved positive wherever
+$\delta\le1$, there can be no earlier point at which $\delta\ge1$.
+
+It remains to exclude the central excitation. At $\eta=1/2$ the diagonal
+in Lemma \ref{compression} is at least $d/(2K)\ge4/9$. Each off-diagonal
+has magnitude less than $\sqrt{(9/8)^2-1}/3$, by the estimate in that
+proof with $\sqrt{(K+1)^2-f^2}$ kept in the numerator and $f\geq d+2$.
+Strict diagonal dominance applies. The comparison for $\eta$ on either
+side of $1/2$ now follows as in Theorem \ref{horatio}.
+\end{proof}
+
+\section{Microwave thresholds in holmium}
+
+We now return to neutral $^{165}{\rm Ho}$. In the electronic level
+$4f^{11}6s^2\,{}^4I^\circ_{15/2}$ the values $J=15/2$, $I=7/2$ give
+\[
+ d=4,\qquad K=11,\qquad n=7=d+3.
+\]
+We work in GHz, dividing energies by Planck's constant. In particular
+$b=\beta B$ for a field $B$ in tesla and $\beta=\mu_B/h$ in GHz/T.
+Our reference model retains the magnetic dipole and electric quadrupole
+terms of the hyperfine interaction. With $X=\mathbf I\cdot\mathbf J$ it is
+\[
+ D=AX+Q\frac{3X^2+\frac32 X-I(I+1)J(J+1)}
+                   {2I(2I-1)J(2J-1)} .
+\]
+Here $Q$ is the quadrupole constant. We use the following decimal inputs
+for reproducibility.
+\[
+ \begin{array}{ccl}
+ \toprule
+ \text{Parameter}&\text{Value}&\text{Units}\\
+ \midrule
+ A&0.800583173 &{\rm GHz}\\
+ Q&-1.66807870 &{\rm GHz}\\
+ g&1.1951429&\text{dimensionless}\\
+ r&0.0006423&\text{dimensionless}\\
+ \beta&13.996244917 &{\rm GHz/T}\\
+ \bottomrule
+ \end{array}
+\]
+For $A,Q$ we use the literature column of Table 6.4 in Heinke \cite{Heinke}.
+The effective atomic coefficients come from Dankwort and Ferch \cite{DF},
+with $r=-g_I$. The two-constant approximation drops higher multipoles,
+which were studied explicitly by Dankwort, Ferch and Gebauer \cite{DFG}.
+Different fits should be used with their respective Hamiltonians. We neglect
+mixing with other electronic levels beyond the effective constants.
+
+To compute $e_F$ replace $X$ by
+$x_F=(F(F+1)-I(I+1)-J(J+1))/2$. As a check the successive intervals in GHz are
+\[
+ \begin{array}{c|rrrrrrr}
+ F&4&5&6&7&8&9&10\\ \hline
+ e_{F+1}-e_F&4.3093&5.0963&5.8424&6.5408&7.1848&7.7675&8.2822 .
+ \end{array}
+\]
+All are positive, and $r/(g+r)<0.00054$. Theorem \ref{switch} applies.
+One can bracket the field before doing any diagonalization of the
+hyperfine Hamiltonian. Let $\phi_L$ be the lowest unit vector of $Z_L$
+and $\bar e_L=\langle D\phi_L,\phi_L\rangle$. Trial vectors with $F=4$
+on the right and with $m_J=-J$ on the left give
+\[
+ e_4-6.5t\leq L_R\leq e_4-5.1t,\qquad
+ e_5-7.5t\leq L_L\leq\bar e_L-7.5t .
+\]
+Thus $h_4/(2.4-2\eta)\leq t_*\leq(\bar e_L-e_4)/(1-2\eta)$.
+For our inputs $\bar e_L-e_4\simeq9.3545$ GHz and the interval in tesla
+runs from about $0.107$ to $0.560$. This elementary bracket uses the
+actual values of the Zeeman coefficients. In contrast, the bound in
+Theorem \ref{horatio} stays sharp when we allow the ratio $r/g$ to vary.
+
+To locate the crossing more precisely we will only need the 3 blocks
+of sizes $8,8,7$, corresponding to $M=-4,-3,-5$. The remaining 105 states
+are excluded from the competition by Theorem \ref{order}.
+
+\begin{thm}\label{holmium}
+For the stated decimal model the ground projection is $-4$, and the lowest
+excitation frequency is
+\[
+ \nu(B)=\min(\nu_+(B),\nu_-(B)),\qquad
+ \nu_\pm(B)=E_{-4\pm1}(B)-E_{-4}(B).
+\]
+The two branches cross just once for $B>0$, with
+\[
+ 0.22545749<B_*<0.22545750,\qquad 5.1006954<\nu_*<5.1006955
+\]
+in tesla and GHz, respectively. Their slope difference at the crossing is
+between $17.57$ and $17.58$ GHz/T.
+\end{thm}
+
+\begin{proof}
+The analytic part follows from Theorems \ref{order} and \ref{switch}.
+We detail the small rational calculation establishing the enclosures.
+In the product basis use monomials with squared norms
+\[
+ w_m=\left[\binom{15}{J+m}\binom7{I+M-m}\right]^{-1},
+ \qquad m=m_J.
+\]
+Then $J_\pm$ acts with coefficient $J\mp m$, and similarly for $I_\pm$.
+Hence all matrices and scalar products are rational at rational fields.
+For $M=-4,-3,-5$ use the following trial frequencies in GHz.
+\[
+ q_{-4}=-51.44434866515334636903,\qquad
+ q_{-3}=q_{-5}=-46.34365323635406511147.
+\]
+Take $l=0.2254574960025628713892$ and $u=l+10^{-22}$ in tesla.
+At the midpoint set the first coordinate in increasing $m$ order to $1$
+and solve the remaining rows of $(H_M-q_M)v=0$. Keep this vector fixed.
+Write $R_M(B)$ for its Rayleigh quotient and put $\rho=10^{-18}$.
+
+The following checks use just elimination and weighted dot products. The
+short program \texttt{certificate.py} supplies the integer arithmetic.
+At each endpoint the compression deleting the first coordinate exceeds
+$q_M+2$, by positive elimination pivots. Also
+\[
+ |R_M-q_M|<10^{-16},\qquad
+ \|(H_M-R_M)v\|^2\leq\rho^2\|v\|^2 .
+\]
+These estimates hold on the entire interval by affinity and convexity.
+Interlacing puts the second eigenvalue above $R_M+1$. Thus
+$R_M-\rho^2\leq E_M\leq R_M$ by Temple's inequality. Indeed the expectation
+of $(H_M-E_M)(H_M-\lambda_2)$ is at least zero, with $\lambda_2$ the
+second eigenvalue. The final rational comparisons are
+\[
+ R_{-3}(l)<R_{-5}(l)-\rho^2,\qquad
+ R_{-5}(u)<R_{-3}(u)-\rho^2 .
+\]
+This certifies the root and frequency bounds.
+
+The normalized trial vector has norm at most $\rho$ off the ground line
+of its block. After phase choice its distance from $u_M$ is at most
+$2\rho$. Thus an expectation of $G_z=gJ_z-rI_z$ has error at most $40\rho$
+since $\|G_z\|<10$. For $m_M=-\langle G_z u_M,u_M\rangle$ this gives
+$1.25572<m_{-5}-m_{-3}<1.25574$. Multiplication by $\beta$ proves
+the slope estimate.
+\end{proof}
+
+The decimal enclosures certify the calculation with fixed inputs.
+For comparison with spectroscopy we should distinguish 2 sets of
+hyperfine constants. The entries in our table are the dipole and
+quadrupole constants after the correction for second-order mixing
+within the ground term. The effective constants fitted by Dankwort,
+Ferch and Gebauer \cite{DFG} to the 7 observed intervals incorporate
+the effect of this mixing. To use the latter directly in a single
+electronic level we take
+\[
+ A'=800.583645\ {\rm MHz},\quad Q'=-1668.00527\ {\rm MHz},\quad
+ C'=-1.504\ {\rm kHz},\quad D'=-0.137\ {\rm kHz}.
+\]
+For clarity, let $W_k$ be the degree $k$ polynomial in $x_F$ orthogonal
+to all lower degrees for the weights $2F+1$, normalized by $W_k(x_K)=1$.
+These are the normalized scalar multipoles. Indeed the tensor operators
+of different ranks are orthogonal for the trace inner product, and
+$X^k$ contains only ranks at most $k$. The first $k+1$ powers are linearly
+independent up to $k=7$, which identifies their span. In this convention
+the effective zero-field energies, up to a common scalar, are
+\[
+ e_F=A'IJW_1(x_F)+\frac{Q'}4 W_2(x_F)+C'W_3(x_F)+D'W_4(x_F).
+\]
+The following numerical comparison uses the same $g,r$ in both rows.
+The intervals remain strictly positive, so Theorem \ref{horatio} applies
+without any new proof of uniqueness.
+\[
+ \begin{array}{lcc}
+ \toprule
+ \text{Hyperfine inputs}&B_*\ ({\rm T})&\nu_*\ ({\rm GHz})\\
+ \midrule
+ A,Q&0.2254574960&5.10069543\\
+ A',Q',C',D'&0.2254568253&5.10068025\\
+ \bottomrule
+ \end{array}
+\]
+The change is about $-0.67\,\mu{\rm T}$ and $-15.2$ kHz. Independently,
+varying $g$ by $+2.5\cdot10^{-6}$ or $r$ by $+4.2\cdot10^{-6}$, the
+respective uncertainties quoted by Dankwort and Ferch \cite{DF}, moves
+the reference field by $-0.47$ or $+0.72\,\mu{\rm T}$. These are separate
+sensitivities. A joint experimental uncertainty would also require the
+correlations and the field-dependent corrections to our model. We retain
+the 2-term reference for all the holmium calculations below.
+
+For spectroscopy the robust prediction is a crossing near $0.22546$ T
+and $5.1007$ GHz. A scan in field would be needed to locate the actual
+crossing. Figure 2 gives the 2 transition frequencies over a wider range.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=32cm,y=.58cm,font=\small]
+\foreach \y in {0,2,4,6,8}{
+ \draw[black!14] (0,\y)--(.4,\y);
+ \node[left] at (0,\y) {\y};}
+\draw[black!55] (0,8.7)--(0,0)--(.4,0);
+\foreach \x in {0,.1,.2,.3,.4}{\draw (\x,0)--++(0,-.12);
+ \node[below] at (\x,-.12) {\pgfmathprintnumber{\x}};}
+\node[rotate=90] at (-.027,4.4) {Frequency (GHz)};
+\node at (.2,-1.15) {Magnetic field (T)};
+\draw[black!50,densely dotted] (.2254575,0)--(.2254575,5.1007);
+\draw[sea,very thick] plot[smooth] coordinates {(0,0)(.02,.55030)(.04,1.06810)(.06,1.55989)(.08,2.03093)(.10,2.48526)(.12,2.926)(.14,3.35551)(.16,3.77562)(.18,4.18778)(.20,4.59313)(.22,4.99261)(.2254575,5.1007)};
+\draw[sea,thick,dashed] plot[smooth] coordinates {(.2254575,5.1007)(.24,5.38696)(.26,5.77682)(.28,6.16271)(.30,6.54507)(.32,6.92427)(.34,7.30063)(.36,7.67444)(.38,8.04593)(.4,8.41530)};
+\draw[rust,thick,dashed] plot[smooth] coordinates {(0,4.30930)(.02,4.40884)(.04,4.50366)(.06,4.59194)(.08,4.67332)(.10,4.74811)(.12,4.81683)(.14,4.88005)(.16,4.93834)(.18,4.99223)(.20,5.04218)(.22,5.08859)(.2254575,5.1007)};
+\draw[rust,very thick] plot[smooth] coordinates {(.2254575,5.1007)(.24,5.13184)(.26,5.17223)(.28,5.21003)(.30,5.2455)(.32,5.27885)(.34,5.31026)(.36,5.33990)(.38,5.36792)(.4,5.39445)};
+\fill (.2254575,5.1007) circle[radius=2pt];
+\draw[thin] (.2254575,5.1007)--(.153,6.95)--(.129,6.95);
+\node[left] at (.129,6.95) {$225.46$ mT, $5.1007$ GHz};
+\node[sea] at (.065,2.8) {$M=-3$};
+\node[rust] at (.333,4.65) {$M=-5$};
+\end{tikzpicture}
+\caption{Transitions from $M=-4$ to the two neighboring sector minima.
+The solid curve follows the first excitation. The dashed continuation
+tracks the other transition, which can have higher levels below it.}
+\end{figure}
+
+A second observable is the relative contribution of each line to the
+static transverse response. To specify the normalization, let $G_-=G_+^*$
+and $G_x=(G_++G_-)/2$. We recall the familiar relation between transverse
+susceptibility and magnetization for a rotation-invariant system. Its
+spectral form is particularly useful here.
+
+\begin{prop}\label{sum}
+Let $u$ be the ground state at positive $b$, of energy $E$ and moment
+$m=-\langle G_z u,u\rangle$. For an orthonormal family of all excited
+states $v_j$ with definite projection and frequencies $\nu_j=E_j-E$, one has
+\[
+ \sum_j\frac{|\langle G_+u,v_j\rangle|^2+
+                   |\langle G_-u,v_j\rangle|^2}{\nu_j}
+ =\frac{2m}{b}.
+\]
+Thus the inverse-frequency weights have a normalization involving only the
+ground state.
+\end{prop}
+
+\begin{proof}
+Add $sG_x$ to the Hamiltonian. By joint rotation of the two spins its
+lowest eigenvalue is $E(\sqrt{b^2+s^2})$. Its second derivative at zero
+is $-m/b$. Second-order perturbation theory gives the same derivative as
+$-2\sum_j|\langle G_xu,v_j\rangle|^2/\nu_j$. For each $j$ at most one
+of the two circular terms contributes. This proves the formula.
+\end{proof}
+
+At the crossing, a decomposition by projection fixes the two lines even
+though the energy alone no longer separates them. Their shares can be
+enclosed using the same trial vectors as before.
+
+\begin{prop}
+For the model in Theorem \ref{holmium}, the two lines at $B_*$ account
+together for strictly more than $99.96\%$ of the static transverse response.
+Individually their shares are between $0.86901$ and $0.86902$ for $M=-3$
+and between $0.13064$ and $0.13065$ for $M=-5$.
+\end{prop}
+
+\begin{proof}
+Use $b|\langle G_\pm u_{-4},u_{-4\pm1}\rangle|^2/(2m\nu_*)$.
+For any operator $T$ of norm at most $N$, replacing the two normalized
+vectors by the normalized trials changes the squared matrix element by
+at most $8\rho N^2$. The trials give rational squared matrix elements.
+With $N=10$ and $8.75546<m<8.75547$, retaining the full rational bounds
+in \texttt{certificate.py} gives a sum in $(0.9996567,0.9996568)$ and the
+individual bounds above.
+\end{proof}
+
+These shares concern a static susceptibility. Absorption peak heights in
+a frequency scan depend also on polarization, linewidth and populations.
+In particular the weaker line becomes the lower one as the field increases
+past the crossing.
+
+How important is the quadrupole term? With $Q=0$ the bounds at the end
+of the comparison of the two neighbors in Section 4 give
+\[
+ \frac{4A}{\beta(g-r)}< B_*^{(0)} < \frac{5A}{\beta(g-r)}.
+\]
+Numerically the 2 ends are about $0.192$ and $0.239$ T. Diagonalizing
+with $Q=0$ gives $B_*^{(0)}\simeq0.21006$ T and a frequency of $4.7522$
+GHz. Thus $\gamma t_*\simeq4.387$ in the units of Section 4, compared
+with $4$ in the oscillator model. Restoring the quadrupole term shifts the field by
+about $15.4$ mT, while leaving its uniqueness intact.
+
+There is also a way to see which of the seven zero-field intervals matter.
+Regard $B_*$ as a function of $h_F=e_{F+1}-e_F$, with the Zeeman
+coefficients fixed. Put $s=(E_R-E_L)'(B_*)$ and denote by $P_{>F}$ the
+sum of the projections onto multiplets of spin larger than $F$.
+
+\begin{prop}\label{intervals}
+For the holmium spins and $g>r\geq0$, the crossing field is an analytic
+function of the positive intervals, homogeneous of degree one. It satisfies
+\[
+ \frac{\partial B_*}{\partial h_F}
+ =\frac{\|P_{>F}u_L\|^2-\|P_{>F}u_R\|^2}{s}.
+\]
+At the inputs of Theorem \ref{holmium} all seven derivatives are positive.
+\end{prop}
+
+\begin{proof}
+The first assertions follow from Theorem \ref{horatio}, simplicity in each block
+and a common rescaling of the field and the intervals. With $e_4$ fixed
+we have $\partial D/\partial h_F=P_{>F}$. Differentiate the two lowest
+eigenvalues at fixed field and then the equation $E_R(B_*)=E_L(B_*)$.
+This gives the formula.
+
+For the signs, evaluate the projections on the same rational vectors.
+In terms of $X$ and its eight eigenvalues $x_f$ one has
+\[
+ P_{>F}=\sum_{f>F}\ \prod_{\substack{4\leq j\leq11\\ j\ne f}}
+             \frac{X-x_j}{x_f-x_j}.
+\]
+The trial error in the numerator is at most $8\rho$, since both terms
+are expectations of projections. Using also the slope enclosure before
+rounding, we get the following values in T/GHz. Each error is less than
+one unit of the last place shown.
+\[
+ \begin{array}{c|c@{\qquad}c|c}
+ \toprule
+ F&\partial B_*/\partial h_F & F&\partial B_*/\partial h_F\\
+ \midrule
+ 4&4.26657\cdot10^{-2}&8&6.43007\cdot10^{-7}\\
+ 5&7.43477\cdot10^{-3}&9&7.89102\cdot10^{-9}\\
+ 6&6.04211\cdot10^{-4}&10&3.80853\cdot10^{-11}\\
+ 7&2.66352\cdot10^{-5}&&\\
+ \bottomrule
+ \end{array}
+\]
+Even the last derivative is separated from zero. The exact bounds are
+computed at the end of \texttt{certificate.py}.
+\end{proof}
+
+Homogeneity gives a useful check, $\sum_F h_F\,\partial B_*/\partial h_F=B_*$.
+The first interval alone contributes about $82\%$ of this sum. In particular
+a change of $1$ MHz in that interval, keeping all others fixed, moves the
+crossing by about $43\,\mu{\rm T}$ to first order. This calculation also
+explains why a precise measurement of the crossing would constrain mainly
+the bottom of the multiplet ladder.
+
+The sign pattern deserves some care. Increasing all the intervals in
+proportion always increases $B_*$. Increasing just one of them can have
+the opposite effect. We give an analytic example, using the same spins.
+
+\begin{prop}
+For $r=0$, $h_4=1$ and $h_5=\cdots=h_{10}=N$ with $N$ sufficiently
+large, the derivatives of the crossing field with respect to the intervals
+$h_4,\ldots,h_{10}$ have signs
+\[
+ +,\quad +,\quad +,\quad -,\quad -,\quad -,\quad -
+\]
+in that order.
+\end{prop}
+
+\begin{proof}
+The formula in Proposition \ref{intervals} applies at any transverse
+crossing. Subtract $e_5$ and divide by $t$. As $N\to\infty$ the left
+minimum tends to $-13/2$ and the right one to the lowest eigenvalue of
+\[
+ \begin{pmatrix}
+ -51/10-1/t&-\sqrt{476/275}\\
+ -\sqrt{476/275}&-39/10
+ \end{pmatrix}.
+\]
+Indeed all rows above $5$ have diagonal tending to infinity with bounded
+off-diagonals. Their elimination gives a correction $O(1/N)$ uniformly
+on compact positive $t$ intervals. The limiting levels cross at
+$t=143/105$ by taking the determinant after adding $13/2$. This crossing
+is strict, so the unique crossing for finite $N$ tends to it by bracketing.
+
+The limiting right probability at $5$ is $476/2335$, while the left one
+is $1$. For $i=6,\ldots,11$ the last-row recurrence in the proof of
+Theorem \ref{horatio} gives
+\[
+ \frac{u_M(i)}{u_M(i-1)}
+ =\frac{t\,c_i\sqrt{i^2-M^2}}{(i-5)N}\big(1+O(1/N)\big)
+\]
+at the crossing. Thus the ratio of the right to the left squared masses
+on $F\geq j$, for $5\leq j\leq11$, tends to
+\[
+ \frac{476}{2335}\prod_{i=6}^j\frac{i^2-9}{i^2-25}.
+\]
+This increases from a value below $1$ to a value above $1$. Its values at
+$7$ and $8$ are $4284/5137$ and $7140/6071$. This gives the stated signs.
+\end{proof}
+
+We finish with another application of Theorem \ref{switch}. In the ground
+level of fermionic $^{163}{\rm Dy}$ we have $J=8$, $I=5/2$ and $d=11/2$.
+We take the dipole and quadrupole constants $A=162.754272$ MHz and
+$Q=1152.8635$ MHz from the compilation of Fuller \cite{Fuller}.
+For an illustrative calculation we use $g=1.2415867$ from the even
+isotope $^{164}{\rm Dy}$ as a proxy, following the measurements of
+Ferch, Dankwort and Gebauer \cite{FDG}. We take $r=0.000147$ from the
+nuclear moment of about $0.673$ nuclear magnetons, neglecting shielding.
+The successive intervals in GHz are approximately
+\[
+ 0.70196,\quad 0.96126,\quad 1.2854,\quad 1.6831,\quad 2.1629 .
+\]
+They are positive, $2I=5\leq d+3$ and $\eta<1/200$. Thus the lowest
+excitation changes once from $M=-9/2$ to $M=-13/2$. The numerical
+values are $B_*\simeq37.61$ mT and $\nu_*\simeq0.7832$ GHz. This
+prediction concerns a single atom. The degenerate dysprosium Fermi gas
+listed by Chomaz et al. \cite{Chomaz} uses $^{161}{\rm Dy}$, whose
+hyperfine constants differ in sign for the dipole term.
+
+\section{Tensor light shifts}
+
+The axial Hamiltonian distinguishes $M=-3$ from $M=-5$ even at their
+crossing. Light from a trap can remove this symmetry. Li, Wyart, Dulieu and
+Lepers \cite{Li} calculated the scalar, vector and tensor polarizabilities
+of holmium. In a different system, Gregory, Blackmore, Aldegunde, Hutson
+and Cornish \cite{Gregory} studied polarization-dependent avoided crossings
+in ultracold RbCs. Here we compute the coupling of the two specific levels
+which determine the first threshold.
+
+Consider a real unit polarization vector making an angle $\theta$ with the
+field. By axial symmetry it suffices to take the vector in the $xz$ plane.
+The scalar shift drops out of transition frequencies. In a fixed electronic
+level the remaining model for linear polarization is
+\[
+ H(B,\kappa,\theta)=H(B)+\kappa T_\theta,\qquad
+ T_\theta=\frac{3(J_z\cos\theta+J_x\sin\theta)^2-J(J+1)}
+                    {J(2J-1)} .
+\]
+Here $\kappa$ is a signed frequency and $J_x=(J_++J_-)/2$. This expression
+uses the electronic tensor operator throughout the mixed hyperfine manifold.
+
+We first verify that the permitted coupling actually occurs. For this
+argument the sign of the holmium quadrupole constant is useful.
+
+\begin{lem}
+In the model of Section 6 the two sector minima satisfy
+\[
+ |\langle J_+^2 u_{-5},u_{-3}\rangle|>0
+\]
+for every positive field.
+\end{lem}
+
+\begin{proof}
+In the product basis write $D=aX-cX^2+\text{scalar}$, where
+$a=A+3Q/(2D_0)$, $c=-3Q/D_0$ and $D_0=2I(2I-1)J(2J-1)$.
+Here $c>0$ and $a>2cIJ$ by the stated inputs. The diagonal entries $x_i$
+of the tridiagonal matrix $X$ have $|x_i|\leq IJ$, and its neighboring
+entries are positive. Thus the first off-diagonal of $D$ has entries
+\[
+ X_{i,i+1}\big(a-c(x_i+x_{i+1})\big)>0,
+\]
+while its second off-diagonal is negative. The Zeeman term is diagonal.
+Conjugation by the signs $(-1)^{I-m_I}$ therefore gives a connected
+matrix with all off-diagonals $\leq0$. The ground vectors of both blocks
+can be chosen positive in this convention. Since $J_+^2$ preserves $m_I$,
+its permitted entries are still positive. At least one such entry exists,
+for instance from $m_J=-15/2$, $m_I=5/2$.
+\end{proof}
+
+We distinguish the separation at the old field from the minimum obtained
+after retuning it. Write $u_R=u_{-3}$, $u_L=u_{-5}$ at $B_*$ and put
+\[
+ s=\left.\frac{d}{dB}(E_R-E_L)\right|_{B_*},\qquad
+ D_2=\langle T_0u_R,u_R\rangle-\langle T_0u_L,u_L\rangle,\qquad
+ P_2(x)=\frac{3x^2-1}{2}.
+\]
+Thus $s>0$ by Section 3, and numerically $D_2\simeq-0.39868$.
+
+\begin{thm}\label{tilt}
+Near $B_*$ and for sufficiently small $|\kappa|$ the two excited levels
+under consideration have a unique local minimum of their separation at
+\[
+ B_{\min}=B_*-\frac{\kappa}{s}D_2P_2(\cos\theta)+O(\kappa^2).
+\]
+The minimum separation in frequency units satisfies
+\[
+ \Delta_{\min}=|\kappa|\sin^2\theta\,\big(C_*+O(|\kappa|)\big),\qquad
+ C_*=\frac{3|\langle J_+^2u_L,u_R\rangle|}{2J(2J-1)}.
+\]
+The errors are uniform in $\theta$ and $0.18214<C_*<0.18215$ for the
+specified model. Axial polarization preserves an exact crossing.
+\end{thm}
+
+\begin{proof}
+At $B_*$ the doublet is isolated from every other eigenvalue. Project onto
+the nearby two-dimensional spectral space by a contour integral of the
+resolvent. Project $u_R,u_L$ into this space and multiply the two columns
+by the inverse square root of their Gram matrix. This gives a real analytic
+orthonormal frame. First derivatives of its matrix of $H$ are the compressed
+derivatives of $H$, because the initial restriction is scalar.
+
+Write $x=B-B_*$, let $f$ be the difference of the two diagonal entries of
+this matrix and let $w$ be twice its off-diagonal. In a state of definite
+$M$ the expectations of $J_x^2,J_y^2$ agree and the mixed term has zero
+expectation. Hence
+\[
+ f=sx+\kappa D_2P_2(\cos\theta)+O((|x|+|\kappa|)^2).
+\]
+Only the $J_+^2$ term connects $L$ to $R$ at first order. Choose phases
+so this matrix element is positive. Then
+\[
+ w=\kappa\sin^2\theta\,\big(C_*+O(|x|+|\kappa|)\big).
+\]
+For the factor in the error term, treat the three coefficients of
+$J_z^2,J_zJ_x+J_xJ_z,J_x^2$ as independent variables. Rotation by $\pi$
+about $z$ reverses the second coefficient and acts by the same sign on the
+two original states. Thus $w$ is even in the second coefficient. It
+vanishes when the second and third are both zero by conservation of $M$.
+Analyticity therefore factors each term by the third coefficient or by the
+square of the second, giving the stated uniform expansion with derivatives
+in $x$.
+
+The squared separation is $f^2+w^2$. Its second derivative in $x$ at the
+unperturbed crossing equals $2s^2$. The implicit function theorem applied
+to $ff_x+ww_x=0$ gives the unique local minimum and the displayed shift.
+There $f=-ww_x/f_x=O(\kappa^2\sin^4\theta)$, proving the gap formula.
+When $\sin\theta=0$ the two blocks remain separate, and $f$ has a simple
+zero nearby. Finally the trial-vector calculation of Section 6, now with
+$\|J_+^2\|\leq64$, bounds $C_*^2$ between $0.03317581$ and $0.03317582$.
+\end{proof}
+
+In particular the angle $\cos^2\theta=1/3$ cancels the leading shift of
+the center while keeping two thirds of the maximal first-order separation.
+This gives a way to vary one effect while checking the other. The following
+table compares the local two-level formula with a direct calculation in
+the $128$-dimensional space for $\kappa=100$ kHz. We minimized over the
+field separately in each row.
+\[
+ \begin{array}{ccc}
+ \toprule
+ \theta& C_*\sin^2\theta &\Delta_{\min}/|\kappa|\ \text{from diagonalization}\\
+ \midrule
+ 0&0&0\\
+ \pi/4&0.091071&0.091072\\
+ \pi/2&0.182142&0.182142\\
+ \bottomrule
+ \end{array}
+\]
+
+For an illustration with a wavelength, take the calculated real
+polarizabilities $\alpha_{\rm scal}=187$, $\alpha_{\rm tens}=-3.5$ in atomic units at
+$1064$ nm from Table VI of Li et al. \cite{Li}. For a scalar trap depth
+$U_0$ the local magnitude at the trap center is
+$|\kappa|=|\alpha_{\rm tens}/\alpha_{\rm scal}|U_0/h$ in Hz. Thus at transverse polarization
+the leading separation is about $0.00341\,U_0/h$. A hypothetical depth
+$U_0/k_B=100\,\mu{\rm K}$ gives about $7.1$ kHz, corresponding to a
+field scale $\Delta_{\min}/s$ of about $4$ mG.
+
+This estimate uses a different wavelength from the $532$ nm trap of
+Yip \cite{Yip}. It concerns a single intensity. A cloud samples an intensity
+distribution, and an experimental resolution estimate would also need
+the field inhomogeneity and the microwave linewidth. In particular the
+predicted avoided crossing is much narrower in field than the precision
+suggested by quoting $B_*$ to two or three significant figures.
+
+One can also keep the field fixed at $B_*$. The same two-dimensional matrix
+then gives a different prediction,
+\[
+ \Delta_{\rm fixed}=|\kappa|
+ \sqrt{D_2^2 P_2(\cos\theta)^2+C_*^2\sin^4\theta}+O(\kappa^2).
+\]
+In fact the first-order separation at fixed field is positive for every
+angle. At $\theta=0$ it is about $0.399|\kappa|$, even though scanning
+the field recovers an exact crossing. A frequency scan at a single field
+can therefore give a misleading indication of the coupling.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=.136cm,y=11.2cm,font=\small]
+\foreach \y in {0,0.1,0.2,0.3,0.4}{
+ \draw[black!14] (0,\y)--(90,\y);
+ \node[left] at (0,\y) {\y};}
+\draw[black!55] (0,.42)--(0,0)--(90,0);
+\foreach \x in {0,15,30,45,60,75,90}{
+ \draw (\x,0)--++(0,-.007);
+ \node[below] at (\x,-.007) {\x};}
+\node[rotate=90] at (-9,.21) {Separation in units of $|\kappa|$};
+\node at (45,-.062) {Polarization angle $\theta$ (degrees)};
+\draw[black!45,densely dotted] (54.73561,0)--(54.73561,.36);
+\draw[rust,thick,dashed] plot[smooth,domain=0:90,samples=61]
+ (\x,{sqrt((.398683*(3*cos(\x)*cos(\x)-1)/2)^2+(.182142*sin(\x)*sin(\x))^2)});
+\draw[sea,very thick] plot[smooth,domain=0:90,samples=61]
+ (\x,{.182142*sin(\x)*sin(\x)});
+\fill (54.73561,.121428) circle[radius=2pt];
+\node[rust,anchor=west] at (27,.334) {Fixed field $B_*$};
+\node[sea] at (73,.092) {Retuned field};
+\node at (65,.366) {$\cos^2\theta=1/3$};
+\end{tikzpicture}
+\caption{Leading separation of the two excited levels. The curves agree
+at the angle for which the leading shift of the crossing field vanishes.
+Only the solid curve measures the minimum obtained in a field scan.}
+\end{figure}
+
+A direct check would use two polarizations. With axial polarization the
+position of the crossing measures the shift $-\kappa D_2/s$ relative to $B_*$.
+With transverse polarization the displacement should be half as large
+and of opposite sign. The minimum separation should at the same time
+increase from zero to $C_*|\kappa|$ to first order. One can eliminate the unknown field origin by subtracting the two
+measured positions. In particular the ratio
+\[
+ \frac{\Delta_{\min}(\pi/2)}
+      {s\,|B_{\min}(\pi/2)-B_{\min}(0)|}
+ =\frac{2C_*}{3|D_2|}+O(|\kappa|)\simeq 0.305
+\]
+is independent of the light intensity to leading order, provided that
+the intensity is the same in the two measurements.
+
+\section{Magnetic response and dipolar interaction}
+
+A crossing in the excitation spectrum need not leave a singularity in a
+ground-state observable. We illustrate this with the dipolar interaction
+between two atoms in their lowest internal state. Throughout this section
+the light shift is absent and the field is positive.
+
+Write $\mathbf G=g\mathbf J-r\mathbf I$, so the physical magnetic moment
+operator is $-\mu_B\mathbf G$. For a single atom the expectation points
+along the field. Its component in Bohr magnetons is $m=-dE/db$, with
+$E$ the ground energy in the same units as $b$.
+
+\begin{prop}
+For $d=J-I>0$ and the general interaction of Section 1, the function $m$
+is real analytic with strictly positive derivative on $(0,\infty)$. Its
+two limits are
+\[
+ m_0=d\left((g+r)\frac{J+1}{d+1}-r\right),\qquad
+ m_\infty=gJ+rI .
+\]
+The weak-field correction is
+\[
+ m=m_0+2b(g+r)^2\frac{(2d+1)c_{d+1}^2}{e_{d+1}-e_d}+O(b^2)
+\]
+and the approach to $m_\infty$ is of order $b^{-2}$.
+\end{prop}
+
+\begin{proof}
+Theorem \ref{order} fixes $M=-d$ for the whole interval. Thus
+$m=-(g+r)L_{-d}'(t)-rd$. The strict second derivative inequality of
+Section 1 applies since this sector has dimension $2I+1$. At $t=0$ its
+lowest vector has $F=d$ and $a_d=(J+1)/(d+1)$. Only $F=d+1$ contributes
+to the second derivative there. This gives both weak-field formulas.
+
+At large $t$ divide the Hamiltonian in this sector by $t$ and perturb
+$Z_{-d}$ by $D_{-d}/t$, ignoring the scalar. Order the product eigenvectors
+$\phi_j$ of $Z_{-d}$ by their eigenvalues $z_j=-J+j$, starting at $j=0$.
+Simple eigenvalue perturbation gives
+\[
+ m_\infty-m=\frac{g+r}{t^2}
+ \sum_{j=1}^{2I}\frac{|\langle D\phi_0,\phi_j\rangle|^2}{j}+O(t^{-3}).
+\]
+The sum is positive since $D_{-d}$ and $Z_{-d}$ have no common eigenvector.
+\end{proof}
+
+We use the dipolar length convention of Chomaz, Ferrier-Barbut, Ferlaino,
+Laburthe-Tolra, Lev and Pfau \cite{Chomaz}. Denote by $m_{\rm at}$ the
+atomic mass, to distinguish it from the dimensionless moment. The length is
+\[
+ a_{\rm dd}(B)=\frac{\mu_0m_{\rm at}\mu_B^2}{12\pi\hbar^2}\,m(B)^2.
+\]
+For holmium, $m_0=6.8g+2.8r$ and $m_\infty=7.5g+3.5r$. A nominal
+$9\mu_B$ gives a good indication of the high-field scale. At low fields
+the choice of the hyperfine state makes an appreciable difference.
+Here are values in the model of Section 6 with $m_{\rm at}=164.93033$
+atomic mass units and $a_0$ the Bohr radius.
+\[
+ \begin{array}{ccc}
+ \toprule
+ B\ ({\rm T})&m&a_{\rm dd}/a_0\\
+ \midrule
+ 0^+&8.1288&88.16\\
+ 0.01&8.2114&89.96\\
+ 0.05&8.4337&94.90\\
+ 0.10&8.5852&98.34\\
+ 0.20&8.7329&101.75\\
+ B_*&8.7555&102.27\\
+ 0.50&8.8723&105.02\\
+ 1.00&8.9277&106.34\\
+ \infty&8.9658&107.25\\
+ \bottomrule
+ \end{array}
+\]
+The last row is a limit within a fixed electronic level. The change in the
+lowest microwave line at $B_*$ occurs on a smooth part of this curve.
+
+We next quantify the reduction to a scalar magnetic interaction. Li,
+Qu\'em\'ener, Wyart, Dulieu and Lepers \cite{HoPair} considered long-range
+holmium pairs with a stretched preparation. Here both atoms start at the
+bottom of the internal spectrum. Fix their separation $R$ and the unit
+vector $\mathbf n$ along the line of centers. Write $\chi$ for its angle
+to the field. In the following formulas measure frequencies in Hz and set
+\[
+ \lambda=\frac{\mu_0\mu_B^2}{4\pi h R^3},\qquad
+ W=\lambda T,\qquad
+ T=\mathbf G_1\cdot\mathbf G_2-
+       3(\mathbf G_1\cdot\mathbf n)(\mathbf G_2\cdot\mathbf n).
+\]
+This isolates the magnetic contribution. Other forces between the atoms,
+including electronic dispersion, are outside this calculation.
+
+For scale, consider the field $B_*$ and a separation of $100$ nm. With
+$w=4\lambda(gJ+rI)^2$, the numbers for the magnetic interaction are
+\[
+ \lambda\simeq12.98\ {\rm Hz},\qquad \lambda m^2\simeq995\ {\rm Hz},
+ \qquad w/\nu_*\simeq8.18\cdot10^{-7}.
+\]
+The following bound then gives an error below $0.0035$ Hz for replacing
+the magnetic energy shift in frequency units by its first-order value.
+The error is absolute. At an angle where the first-order value
+vanishes, the second-order term describes the leading interaction.
+
+\begin{thm}
+Let $\nu$ be the one-atom gap, $U=u\otimes u$ the product ground state
+and $w=4\lambda(gJ+rI)^2$. Write $\delta$ for the lowest eigenvalue of
+$H_1+H_2+W$ minus $2E$. For $2w<\nu$ we have
+\[
+ V-\frac{\|WU\|^2-V^2}{\nu-2w}\ \leq\ \delta\ <\ V,\qquad
+ V=\lambda m^2(1-3\cos^2\chi).
+\]
+The strict upper bound holds for every $R>0$. At $\cos^2\chi=1/3$ one has
+\[
+ \delta=-\lambda^2\left(\frac{2m^3}{b}+C_2\right)+O(\lambda^3),
+ \qquad C_2>0,
+\]
+where $C_2$ comes from intermediate states in which both atoms are excited.
+In particular the purely magnetic shift at this angle is strictly negative
+for every $R>0$ in this model.
+\end{thm}
+
+\begin{proof}
+Use coordinates with last axis along $\mathbf n$. The three coefficients
+of $T$ are $1,1,-2$, and each component of $\mathbf G$ has norm at most
+$gJ+rI$ by rotation. Thus $\|W\|\leq w$. The trial expectation on $U$
+equals $2E+V$ by the axial symmetry of $u$. The next eigenvalue is at
+least $2E+\nu-w$ by the variational principle. The variance on $U$ is
+$\|WU\|^2-V^2$. For $2w<\nu$ the lower bound follows from Temple's inequality,
+as in Section 6.
+
+For strictness of the upper bound take the field along $z$ and $\mathbf n$
+in the $xz$ plane. When $\sin\chi\ne0$, the component of $TU$ with both
+atoms in sector $M+1$, where $M=I-J$, equals
+\[
+ -\frac34\sin^2\chi\,G_+u\otimes G_+u.
+\]
+It is nonzero by Corollary \ref{lines}. When $\sin\chi=0$, the component
+in sectors $M+1,M-1$ is $G_+u\otimes G_-u/2$, also nonzero. Thus $U$
+is never an eigenvector at finite separation. The variational upper bound
+is strict independently of the size of the interaction.
+
+In the expansion at $\cos^2\chi=1/3$ the coefficient of $G_{1z}G_{2z}$ vanishes, while the coefficient of $G_{1x}G_{2z}$ has square $2$. Thus the
+second-order sum over $v_j\otimes u$ and $u\otimes v_j$ is
+\[
+ 4m^2\sum_j\frac{|\langle G_xu,v_j\rangle|^2}{\nu_j}
+ =\frac{2m^3}{b}
+\]
+by Proposition \ref{sum}. The remaining sum is
+\[
+ C_2=\sum_{j,k}
+ \frac{|\langle TU,v_j\otimes v_k\rangle|^2}{\nu_j+\nu_k}.
+\]
+All denominators are positive, and the component in sectors $M+1,M+1$
+just exhibited implies $C_2>0$. The expansion follows by analyticity at
+$\lambda=0$. The ground vector remains symmetric under exchange near $\lambda=0$ since
+the isolated simple eigenvalue starts in the symmetric subspace.
+\end{proof}
+
+At $B_*$, using GHz as the frequency unit in the spectral sums, we find
+\[
+ 2m^3/b\simeq425.39\ {\rm GHz}^{-1},\qquad C_2\simeq15.72\ {\rm GHz}^{-1}.
+\]
+Thus intermediate states with 2 excited atoms contribute about $3.56\%$.
+The 2 lines of Section 6 account for more than $99.96\%$ of the part of this second-order term with one excited atom.
+The full coefficient is smooth through $B_*$. Indeed the inverse of
+$H_1+H_2-2E$ on the complement of $U$ varies analytically there, even
+when two of its positive eigenvalues agree.
+
+The small parameter in this projection is $w/\nu$. At fixed separation
+the estimate loses its force as $B$ tends to zero, since the low-field
+multiplet becomes degenerate. The limiting length in the table describes
+a selected state. A theory of a gas in this regime would also have to
+specify the preparation, the collision channels and the short-range
+scattering data. The internal spectrum alone does not determine the sound
+speed of such a gas.
+
+
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+
+\bibitem{BR}
+M. Bhattacharya and C. Raman, Detecting level crossings without looking
+at the spectrum, \textit{Phys. Rev. Lett.} \textbf{97} (2006), 140405.
+
+\bibitem{Chomaz}
+L. Chomaz, I. Ferrier-Barbut, F. Ferlaino, B. Laburthe-Tolra, B.L. Lev
+and T. Pfau, Dipolar physics: a review of experiments with magnetic quantum
+gases, \textit{Rep. Prog. Phys.} \textbf{86} (2023), 026401.
+
+\bibitem{DF}
+W. Dankwort and J. Ferch, Reevaluation of the atomic $g_J$-factor and
+the nuclear $g_I$-factor of $^{165}$Ho, \textit{Z. Phys.} \textbf{267}
+(1974), 239--241.
+
+\bibitem{DFG}
+W. Dankwort, J. Ferch and H. Gebauer, Hexadecapole interaction in the
+atomic ground state of $^{165}$Ho, \textit{Z. Phys.} \textbf{267} (1974),
+229--237.
+
+\bibitem{FDG}
+J. Ferch, W. Dankwort and H. Gebauer, Hyperfine structure investigations
+in Dy I with the atomic beam magnetic resonance method,
+\textit{Phys. Lett. A} \textbf{49} (1974), 287--288.
+
+\bibitem{Fuller}
+G.H. Fuller, Nuclear spins and moments, \textit{J. Phys. Chem. Ref. Data}
+\textbf{5} (1976), 835--1092.
+
+\bibitem{Gaudin}
+M. Gaudin, Diagonalisation d'une classe d'hamiltoniens de spin,
+\textit{J. Phys. (Paris)} \textbf{37} (1976), 1087--1098.
+
+\bibitem{Gregory}
+P.D. Gregory, J.A. Blackmore, J. Aldegunde, J.M. Hutson and S.L. Cornish,
+ac Stark effect in ultracold polar $^{87}$Rb$^{133}$Cs molecules,
+\textit{Phys. Rev. A} \textbf{96} (2017), 021402(R).
+
+\bibitem{HMP}
+R.A. Haberstroh, T.I. Moran and S. Penselin, Direct measurement of the
+nuclear magnetic dipole moment of Ho$^{165}$ with the atomic beam magnetic
+resonance method, \textit{Z. Phys.} \textbf{252} (1972), 421--427.
+
+\bibitem{Heinke}
+R.M. Heinke, In-source high-resolution spectroscopy of holmium radioisotopes
+- On-line tailored perpendicular laser interaction at ISOLDE's Laser Ion
+Source and Trap LIST, PhD thesis, Johannes Gutenberg University Mainz (2019).
+
+\bibitem{HP}
+T. Holstein and H. Primakoff, Field dependence of the intrinsic domain
+magnetization of a ferromagnet, \textit{Phys. Rev.} \textbf{58} (1940),
+1098--1113.
+
+\bibitem{KK}
+J. Kaplan and C. Kittel, Exchange frequency electron spin resonance in
+ferrites, \textit{J. Chem. Phys.} \textbf{21} (1953), 760--761.
+
+\bibitem{Kar}
+S.G. Karshenboim, Sum rules for an atomic hyperfine structure in a magnetic
+field, \textit{Can. J. Phys.} \textbf{84} (2006), 801--811.
+
+\bibitem{Li}
+H. Li, J.-F. Wyart, O. Dulieu and M. Lepers, Anisotropic optical trapping
+as a manifestation of the complex electronic structure of ultracold
+lanthanide atoms: The example of holmium, \textit{Phys. Rev. A}
+\textbf{95} (2017), 062508.
+
+\bibitem{HoPair}
+H. Li, G. Qu\'em\'ener, J.-F. Wyart, O. Dulieu and M. Lepers, Purely
+long-range polar molecules composed of identical lanthanide atoms,
+\textit{Phys. Rev. A} \textbf{100} (2019), 042711.
+
+\bibitem{LM}
+E. Lieb and D. Mattis, Ordering energy levels of interacting spin systems,
+\textit{J. Math. Phys.} \textbf{3} (1962), 749--751.
+
+\bibitem{Miao}
+J. Miao, J. Hostetter, G. Stratis and M. Saffman, Magneto-optical trapping
+of holmium atoms, \textit{Phys. Rev. A} \textbf{89} (2014), 041401(R).
+
+\bibitem{NG}
+R.I. Nepomechie and X.-W. Guan, The spin-$s$ homogeneous central spin model:
+exact spectrum and dynamics, \textit{J. Stat. Mech.} (2018), 103104.
+
+\bibitem{Newman}
+B.K. Newman, Trapped atom collisions and evaporative cooling of non-S state
+atoms, PhD thesis, MIT (2008).
+
+\bibitem{Oh}
+S. Oh, Z. Huang, U. Peskin and S. Kais, Entanglement, Berry phases, and
+level crossings for the atomic Breit-Rabi Hamiltonian,
+\textit{Phys. Rev. A} \textbf{78} (2008), 062106.
+
+\bibitem{Pan}
+F. Pan, L. Bao, L. Zhai, X. Cui and J.P. Draayer, The extended
+Heine--Stieltjes polynomials associated with a special LMG model,
+\textit{J. Phys. A} \textbf{44} (2011), 395305.
+
+\bibitem{RBW}
+L. Rademaker, A. Beekman and J. van Wezel, Stability and absence of a
+tower of states in ferrimagnets, \textit{Phys. Rev. Research}
+\textbf{2} (2020), 013304.
+
+\bibitem{SM}
+M. Saffman and K. M{\o}lmer, Scaling the neutral-atom Rydberg gate quantum
+computer by collective encoding in holmium atoms,
+\textit{Phys. Rev. A} \textbf{78} (2008), 012336.
+
+\bibitem{VMK}
+D.A. Varshalovich, A.N. Moskalev and V.K. Khersonskii, Quantum Theory of
+Angular Momentum, World Scientific (1988).
+
+\bibitem{Yip}
+C. Yip, Optical dipole trapping, narrow-line cooling, and single atom
+observation of holmium atoms, PhD thesis, University of Wisconsin--Madison
+(2021).
+
+\end{thebibliography}
+\end{document}
